@@ -2,13 +2,13 @@
 
 # Bem Vindo à Interpedia!
 
-## ARQUIVOS ÚTEIS
+## [ARQUIVOS ÚTEIS](https://github.com/InterDesigners/Interpedia/wiki/ARQUIVOS-%C3%9ATEIS)
 
 ## [HISTÓRIA](https://github.com/InterDesigners/Interpedia/wiki/A-HIST%C3%93RIA)
 
-## PERSONAGENS
+## [PERSONAGENS](https://github.com/InterDesigners/Interpedia/wiki/PERSONAGENS)
 
-## MANUAL DO JOGO
+## [MANUAL DO JOGO](https://github.com/InterDesigners/Interpedia/wiki/MANUAL-DO-JOGO)
 
 ## [#PRESSPlay](https://github.com/InterDesigners/Interpedia/wiki/%23PressPlay)
 
