@@ -17,4 +17,6 @@
 
 ### 	Pontuando com Cristais
 
+###     QR Codes
+
 ### 	Vencedor
