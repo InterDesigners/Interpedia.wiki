@@ -1,21 +1,13 @@
-Welcome to the Interpedia wiki!
+![](https://interdesigners.files.wordpress.com/2017/07/conhec3a7a-beta1.gif?w=920&h=383&crop=1)
 
-ARQUIVOS
+Bem Vindo à Interpedia!
 
-HISTÓRIA
+# ARQUIVOS ÚTEIS
 
-	PT. I: A Gênesis do Planeta Alfa.
+# HISTÓRIA
 
-	PT. 2: A Evolução dos Betianos.
+# MANUAL DO JOGO
 
-	PT. 3: A Beta Pré Tecnológica - Arte, Cultura e História
+# #PressPlay
 
-	PT. 4: A Ciência e as Gemas Vitais - O Nascimento de Peixoto.
-
-	PT. 5: I Revolução Tecnológica - A Ascensão de Beta.
-
-	PT. 6: II Revolução Tecnológica - A Posse de Peixoto.
-
-	PT. 7: A Distopia Social.
-
-	PT. 8: A Profecia dos Desescolhidos.
+# REPOSITÓRIO INTERDESIGNERS BETA
