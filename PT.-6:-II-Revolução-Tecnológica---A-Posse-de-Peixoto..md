@@ -1,0 +1,4 @@
+![](https://interdesigners.files.wordpress.com/2017/08/200w_d-7.gif?w=1220)
+
+A medida que as pessoas abidicavam mais e mais de seu poder de decisão e responsibilidade na sociedade, decidiram, pela sugestão de Peixoto, incumbir a ele responsibilidade total pelas diretrizes da sociedade, dando-lhe poder totalitário. 
+    A sociedade entrou numa era de organização sem igual, como que em uma máquina com engrenagens perfeitas e bem lubrificadas, o nível de empregabilidade alcançou pela primeira vez na história os 100%, ainda levando em conta a aptidão e interesse de cada cidadão, a distribuição de recursos era eficiente e justa, permitindo uma satisfação geral a taxa de crimes chegou a zero.
