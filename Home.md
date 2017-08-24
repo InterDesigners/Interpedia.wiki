@@ -2,9 +2,9 @@
 
 # Bem Vindo à Interpedia!
 
-## [ARQUIVOS ÚTEIS](https://github.com/InterDesigners/Interpedia/wiki/ARQUIVOS-%C3%9ATEIS)
-
 ## [HISTÓRIA](https://github.com/InterDesigners/Interpedia/wiki/A-HIST%C3%93RIA)
+
+## [LINKS ÚTEIS](https://github.com/InterDesigners/Interpedia/wiki/LINKS-%C3%9ATEIS)
 
 ## [PERSONAGENS](https://github.com/InterDesigners/Interpedia/wiki/PERSONAGENS)
 
