@@ -4,9 +4,9 @@
 ![](https://interdesigners.files.wordpress.com/2017/08/200w_d-2.gif?w=200)
 ![](https://interdesigners.files.wordpress.com/2017/08/200w_d-5.gif?w=200&h=200&crop=1)
 ![](https://interdesigners.files.wordpress.com/2017/08/200w_d-4.gif?w=200&h=200&crop=1)
-![](https://interdesigners.files.wordpress.com/2017/08/200w_d-12.gif?w=337&h=337&crop=1)
 ![](https://interdesigners.files.wordpress.com/2017/07/giphy4-e1501359744535.gif?w=200&h=200&crop=1)
 ![](https://interdesigners.files.wordpress.com/2017/08/200w_d-6.gif?w=200&h=200)
+![](https://interdesigners.files.wordpress.com/2017/08/200w_d-17.gif?w=920)
 
 > _Há 12 bilhões de anos, havia apenas um breu escuro e silencioso. O nada era preenchido com mais nada. Nenhuma forma de vida era presente. Até que tudo mudou. As partículas absolutas R, G e B surgiram. O espaço vazio rapidamente se expandiu com a combinação desses elementais. Aos poucos, o nada virou algo: calor, luz, energia, água, rochas. Com o passar dos milhares de anos, pequenas formações e junções destes elementos começaram a se acumular no breu, iniciando assim o que hoje conhecemos como Universo.
 
