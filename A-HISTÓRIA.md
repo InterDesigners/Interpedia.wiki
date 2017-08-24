@@ -2,7 +2,7 @@
 
 ## A HISTÓRIA, DE ALFA À ÔMEGA.
 
-### 	PT. I: A Gênesis do Planeta Alfa.
+### 	[PT. I: A Gênesis do Planeta Alfa.](https://github.com/InterDesigners/Interpedia/wiki/PT.-I:-A-G%C3%AAnesis-do-Planeta-Alfa.)
 
 ### 	PT. 2: A Evolução dos Betianos.
 
@@ -12,7 +12,7 @@
 
 ### 	PT. 5: I Revolução Tecnológica - A Ascensão de Beta.
 
-### 	PT. 6: II Revolução Tecnológica - A Posse de Peixoto.
+### 	[PT. 6: II Revolução Tecnológica - A Posse de Peixoto.](https://github.com/InterDesigners/Interpedia/wiki/PT.-6:-II-Revolu%C3%A7%C3%A3o-Tecnol%C3%B3gica---A-Posse-de-Peixoto.)
 
 ### 	PT. 7: A Distopia Social.
 
