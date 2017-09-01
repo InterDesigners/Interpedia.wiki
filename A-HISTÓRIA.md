@@ -14,6 +14,6 @@
 
 ### 	[PT. 6: II Revolução Tecnológica - A Posse de Peixoto.](https://github.com/InterDesigners/Interpedia/wiki/PT.-6:-II-Revolu%C3%A7%C3%A3o-Tecnol%C3%B3gica---A-Posse-de-Peixoto.)
 
-### 	PT. 7: A Distopia Social.
+### 	[PT. 7: A Distopia Social.](https://github.com/InterDesigners/Interpedia/wiki/PT.-7:-A-Distopia-Social.)
 
 ### 	PT. 8: A Profecia dos Desescolhidos.
