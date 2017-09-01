@@ -37,13 +37,13 @@ Possibilidade descartada.
 
 > Começaram então a pesquisar sobre essas cidades e sobre o que aconteceria em cada uma delas no mês de novembro. Na cidade de Bauru, no mês da comunicação, haveria um grande encontro de estudantes. E não eram apenas estudantes de algo qualquer, eram estudantes de matérias artísticas, as pessoas que traziam a beleza à sociedade. Era a oportunidade perfeita!
 
-> Segundo a ciência de Beta, cada indivíduo possui dentro de si uma energia específica à um talento que será desenvolvido durante a vida. A energia que as pessoas voltadas para a área artística possuem é uma energia muito diferente e apreciada em Beta, pois dela podem-se extrair vários talentos e se ela for trabalhada, os Betianos acreditam que capacita seus habitantes para encontrar soluções para diversos problemas. 
+## > Segundo a ciência de Beta, cada indivíduo possui dentro de si uma energia específica à um talento que será desenvolvido durante a vida. A energia que as pessoas voltadas para a área artística possuem é uma energia muito diferente e apreciada em Beta, pois dela podem-se extrair vários talentos e se ela for trabalhada, os Betianos acreditam que capacita seus habitantes para encontrar soluções para diversos problemas. 
 
-> Aquele era o evento - e lugar - mais apropriado para a visita. 
-> Sendo assim, as preparações para visitar a cidade de Bauru começaram a ser feitas. Como os indivíduos escolhidos serão estudantes na maioria de design, foram chamados de Desescolhidos. 
-> ### 
-> Agora só resta aos Betianos e aos seus cientistas finalizarem as preparações e esperarem a data do encontro e da ida à Terra para que tudo desse certo. 
-***
+## > Aquele era o evento - e lugar - mais apropriado para a visita. 
+## > Sendo assim, as preparações para visitar a cidade de Bauru começaram a ser feitas. Como os indivíduos escolhidos serão estudantes na maioria de design, foram chamados de Desescolhidos. 
+## > ### 
+## > Agora só resta aos Betianos e aos seus cientistas finalizarem as preparações e esperarem a data do encontro e da ida à Terra para que tudo desse certo. 
+## ***
 
 
 ![](https://interdesigners.files.wordpress.com/2017/08/tumblr_o94v0czebt1vxgutio1_500.gif?w=920)
