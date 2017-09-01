@@ -4,15 +4,15 @@ Após a formação completa do universo, as partículas R, G e B se condensaram 
 
 Cada uma das Gemas que compõem os Cristais RGB possui uma particularidade. 
 
-## Red 
+## Red ![](https://interdesigners.files.wordpress.com/2017/08/r_lap1.png?w=920)
 
 É a bravura, valentia que leva a natureza do planeta à expansão e descobrimento, estando presente por todo seu corpo celestial; 
 
-##  Green 
+##  Green ![](https://interdesigners.files.wordpress.com/2017/08/g_lap2.png?w=920)
 
 É o zelo e o cuidado para que nessas expansões nada falte, que cada organismo tenha seu ambiente e recursos necessários para sobreviver;
 
-## Blue
+## Blue ![](https://interdesigners.files.wordpress.com/2017/08/b_lap3.png?w=920)
 
 É a criatividade para a criação das mais diversas formas de vida por toda a extensão do planeta.
 
@@ -20,7 +20,7 @@ Cada uma das Gemas que compõem os Cristais RGB possui uma particularidade.
 
 ![](https://interdesigners.files.wordpress.com/2017/08/whatsapp-image-2017-08-14-at-16-57-17.jpeg)
 
-  Com os muitos avanços na tecnologia de Beta, o grupo de cientistas de Roberto Peixoto descobriu uma maneira rudimentar de usar os Cristais RGB para a geração de energia para sua cidade, através da compressão e aquecimento dos cristais, possibilitando um novo horizonte de descobertas para a ciência. Para auxilia-los nas pesquisas o grupo criou uma inteligência artificial com as novas descobertas, inicialmente chamada de ### iaBP, e deram-na todas as informações e conhecimentos sobre as pesquisas.
+  Com os muitos avanços na tecnologia de Beta, o grupo de cientistas de Roberto Peixoto descobriu uma maneira rudimentar de usar os Cristais RGB para a geração de energia para sua cidade, através da compressão e aquecimento dos cristais, possibilitando um novo horizonte de descobertas para a ciência. Para auxilia-los nas pesquisas o grupo criou uma inteligência artificial com as novas descobertas, inicialmente chamada de _**iaBP**_, e deram-na todas as informações e conhecimentos sobre as pesquisas.
 
  No começo a iaBP era apenas uma inteligência artificial inocente, com muito conhecimento mas pouca liberdade de atuação. Porém Roberto Peixoto, chefe da equipe de cientistas que estudavam os Cristais RGB, começou a criar um vínculo com a inteligência que ele mesmo havia criado, aprimorando-a cada vez mais de acordo com o andamento das pesquisas e do desenvolvimento de Beta. 
 
