@@ -16,4 +16,4 @@
 
 ### 	[PT. 7: A Distopia Social.](https://github.com/InterDesigners/Interpedia/wiki/PT.-7:-A-Distopia-Social.)
 
-### 	PT. 8: A Profecia dos Desescolhidos.
+### 	[PT. 8: A Profecia dos Desescolhidos](https://github.com/InterDesigners/Interpedia/wiki/PT.-8:-A-Profecia-dos-Desescolhidos).
