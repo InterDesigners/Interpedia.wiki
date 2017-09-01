@@ -1,0 +1,5 @@
+Druidas e Druidisas Betianos  
+
+> Uma vez que tomava as próprias decisões sozinho, Beto começou a ter que responder por outros assuntos de Beta, mas que ele não estava interessado. Os Betianos vinham conversar com a inteligência artificial sobre todos os tipos de assuntos, pessoais ou não - Beto não queria resolver o problema da Sra. Coral Lina sobre suas guelras enrugadas. Então Beto tomou partido próprio e mandou que um outro grupo de cientistas criasse corpos artificiais idênticos aos dos Betianos e que colocassem partes de sua IA dentro de seus sistemas, podendo assim responder aos cidadãos de Beta de uma maneira mais direta, mas que pudesse focar nos assuntos que realmente importavam para ele - é lógico, para Beta também - como os Cristais RGB.
+
+Assim, quando a Profecia dos Desescolhidos veio à tona, Beto mandou que fizessem o mesmo, mas desta vez com a criação de corpos humanos artificiais para que os Desescolhidos fiquem mais à vontade quando forem tirar dúvidas ou entender como Alfa funciona e como podem ajudá-la a retornar ao seu ápice.
