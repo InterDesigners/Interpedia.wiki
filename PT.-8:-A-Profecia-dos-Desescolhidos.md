@@ -1,10 +1,14 @@
 ### Assim que foi definido o planeta que realmente seria o escolhido para ajudar os Betianos a se recuperarem da crise, a próxima missão era descobrir mais sobre o mesmo, pois, afinal, ainda não sabiam nem mesmo o seu nome. 
 
 ![](https://interdesigners.files.wordpress.com/2017/08/200w_d-15.gif?w=920)
+***
+
 
 > Para isso o Dr. Antônio Linguado foi chamado, arqueólogo e historiólogo com especialidade em linguística betiana antiga, para estudar os idiomas captados nas transmissões e traduzi-los; e o Dr. Claudio Baiacu, ictiólogo renomado, para que pudesse traçar características culturais dessa sociedade para os Betianos que lidassem com a comunicação possuíssem um embasamento maior para trabalhar com os extra-Alfianos.
 
-`Logo de início, Linguado enfrentou diversas dificuldades. Os sinais que eles recebiam não possuíam um mesmo padrão. Cada sinal comportava um padrão completamente diferente do outro, o que dificultava muito seu trabalho, pois sua equipe precisava descobrir qual era o critério de cada padrão semelhanças entre os códigos - diferenças estas que eram bem evidentes.`
+`Logo de início, Linguado enfrentou diversas dificuldades. Os sinais que eles recebiam não possuíam um mesmo padrão. Cada sinal comportava um padrão completamente diferente do outro, o que dificultava muito seu trabalho, pois sua equipe precisava descobrir qual era o critério de cada padrão semelhanças entre os códigos - diferenças estas que eram bem evidentes.
+***
+`
 
 > Ele lembrou-se, então, do que Dr. Robalo havia lhe dito na primeira reunião de equipe: as dimensões daquele planeta alienígena eram inimagináveis se comparadas às do planeta Alfa. 
 > Linguado chegou a conclusão que provavelmente não existia apenas um idioma em um planeta de tal tamanho. Se o planeta fosse tão grande quanto os astrólogos estavam aproximando, era completamente improvável que existisse apenas uma sociedade homogênea em cultura e aspectos vivendo sobre seus solos. Pediu a um de seus assistentes para que comunicassem sobre a possibilidade de várias culturas diferentes ao  Dr. Cláudio e à equipe de tecnologia que seria necessário a ajuda da mesma para que seu trabalho fosse feito. 
@@ -24,6 +28,8 @@ Começaram a ver se seria plausível ir para esta mesma cidade. Logo se deparara
 Possibilidade descartada.
 
 ![](https://interdesigners.files.wordpress.com/2017/08/200w_d-17.gif?w=920)
+***
+
 
 > Concluíram que se eles pesquisassem de modo tão vago não chegariam a lugar nenhum, pois esse lugar Brasil era imenso. Definiram que iriam para o estado de São Paulo pois é o maior tecnopólo do país. Então passaram a procurar por uma característica específica das pessoas que eles querem encontrar neste local. 
 
