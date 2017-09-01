@@ -2,9 +2,9 @@
 
 ## CONHEÇA AQUI OS PERSONAGENS DA HISTÓRIA!
 
-###  	Os BetaBlocks
+###  	[Os BetaBlocks](https://github.com/InterDesigners/Interpedia/wiki/Os-BetaBlocks)
 
-### 	Os Betianos
+### 	[Os Betianos](https://github.com/InterDesigners/Interpedia/wiki/Os-Betianos)
 
 ###     Os Cientistas e a equipe de Roberto Peixoto
 
