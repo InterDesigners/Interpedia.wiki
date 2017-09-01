@@ -1,0 +1,1 @@
+Encontrista convocado por Peixoto, que aceitou a missão de salvar Beta.
