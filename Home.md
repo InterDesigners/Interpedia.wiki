@@ -8,7 +8,7 @@
 
 ## [PERSONAGENS](https://github.com/InterDesigners/Interpedia/wiki/PERSONAGENS)
 
-## [MANUAL DO JOGO](https://github.com/InterDesigners/Interpedia/wiki/MANUAL-DO-JOGO)
+## MANUAL DO JOGO
 
 ## [#PRESSPlay](https://github.com/InterDesigners/Interpedia/wiki/%23PressPlay)
 
