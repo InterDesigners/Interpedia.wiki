@@ -4,7 +4,7 @@
 
 ### 	[PT. I: A Gênesis do Planeta Alfa.](https://github.com/InterDesigners/Interpedia/wiki/PT.-I:-A-G%C3%AAnesis-do-Planeta-Alfa.)
 
-### 	PT. 2: A Evolução dos Betianos.
+### 	[PT. 2: A Evolução dos Betianos.](https://github.com/InterDesigners/Interpedia/wiki/PT.-2:-A-Evolu%C3%A7%C3%A3o-dos-Betianos.)
 
 ### 	PT. 3: A Beta Pré Tecnológica - Arte, Cultura e História
 
