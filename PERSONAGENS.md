@@ -6,12 +6,12 @@
 
 ### 	[Os Betianos](https://github.com/InterDesigners/Interpedia/wiki/Os-Betianos)
 
-###     Os Cientistas e a equipe de Roberto Peixoto
+###     [Os Cientistas e a equipe de Roberto Peixoto](https://github.com/InterDesigners/Interpedia/wiki/Os-Cientistas-e-a-equipe-de-Roberto-Peixoto)
 
-### 	Os Desescolhidos
+### 	[Os Desescolhidos](https://github.com/InterDesigners/Interpedia/wiki/Os-Desescolhidos)
 
-###     Os Druidas e Druidisas Betianos
+###     [Os Druidas e Druidisas Betianos](https://github.com/InterDesigners/Interpedia/wiki/Druidas-e-Druidisas-Betianos)
 
-### 	O Grande Conselho Cósmico
+### 	[O Grande Conselho Cósmico](https://github.com/InterDesigners/Interpedia/wiki/CONSELHO-C%C3%93SMICO)
 
-### 	Beto Peixoto, O Peixe 
+### 	[Beto Peixoto, O Peixe](https://github.com/InterDesigners/Interpedia/wiki/Beto-Peixoto,-O-Peixe)
