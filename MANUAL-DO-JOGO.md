@@ -1,7 +1,7 @@
 ![](https://interdesigners.files.wordpress.com/2017/07/giphy5.gif?w=1020)
-## Saiba aqui todas as informações sobre como jogar o Interdesigners Beta!
+### Saiba aqui todas as informações sobre como jogar o Interdesigners Beta!
 
-###     Perfil Pessoal
+##     Perfil Pessoal
 Cada jogador terá seu perfil online hosteado no google sheets (é recomendado baixar o app) acessado pelo QR code em seu crachá.
 Sua informações pessoais são uma foto, link para facebook, instagram e behance (não obrigatório). 
 Em seu perfil o jogador poderá acessar sua pontuação individual, a pontuação geral dos grupos, a programação das atividades do evento, as BetaNews para se manter atualizado, um mural de recados para comunicação entre jogadores e um mapa da unesp.
@@ -10,12 +10,12 @@ Em seu perfil o jogador poderá acessar sua pontuação individual, a pontuaçã
 No planeta alfa suas proezas são marcadas com Badges.
 Seja você um caçador de troféus específicos, ou um entusiasta desbravador de novas experiências, a cada desafio bem sucedido suas conquistas são recompensadas com insígnias. Assim como as medalhas de um campeão, seus Badges contam sua trajetória, contam quem você é e o que realizou no evento, contam suas proezas e realizações enquanto indivíduo e competidor!
 
-### 	BetaCoins: Como Utilizar 
+## 	BetaCoins: Como Utilizar 
 O BetaCoin é a moeda oficial da cidade Beta. Todas as trasações monetárias são feitas com ela, desde a compra de itens no bazar quanto fichas para as festas!
 #### 	Convertendo o Câmbio
 ####     Armazém do Inter
 
-### 	A Competição
+## 	A Competição
 Os jogadores serão divididos em 3 grupos e competirão para salvarem o planeta Alfa. Ao participarem de atividades tradicionais como palestras e oficinas ganharão pontos para seu grupo, porém, a maior pontuação virá de atividades extraordinárias em que os grupos competirão de diversas formas, como desvendando enigmas e batalhando em jogos...
 #### 	Objetivos
 #### 	Pontuando com Cristais
