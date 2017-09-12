@@ -2,16 +2,20 @@
 ## Saiba aqui todas as informações sobre como jogar o Interdesigners Beta!
 
 ###     Perfil Pessoal
-###     QR Codes
-### 	Badges
+Cada jogador terá seu perfil online hosteado no google sheets (é recomendado baixar o app) acessado pelo QR code em seu crachá.
+Sua informações pessoais são uma foto, link para facebook, instagram e behance (não obrigatório). 
+Em seu perfil o jogador poderá acessar sua pontuação individual, a pontuação geral dos grupos, a programação das atividades do evento, as BetaNews para se manter atualizado, um mural de recados para comunicação entre jogadores e um mapa da unesp.
+##     QR Codes
+## 	Badges
 No planeta alfa suas proezas são marcadas com Badges.
-Seja você um caçador de troféus específicos, ou um entusiasta desbravador de novas experiências, a cada desafio bem sucedido suas conquistas são recompensadas com insígnias. Assim como as medalhas de um campeão, seus Badges contam sua trajetória, contam quem é você...
-### 	A Competição
+Seja você um caçador de troféus específicos, ou um entusiasta desbravador de novas experiências, a cada desafio bem sucedido suas conquistas são recompensadas com insígnias. Assim como as medalhas de um campeão, seus Badges contam sua trajetória, contam quem você é e o que realizou no evento.
+
 ### 	BetaCoins: Como Utilizar 
-O BetaCoin é a moeda oficial da cidade Beta. Todas as trasações monetárias são feitas com ela, desde a
-###     Armazém do Inter
+O BetaCoin é a moeda oficial da cidade Beta. Todas as trasações monetárias são feitas com ela, desde a compra de itens no bazar quanto fichas para as festas!
+## 	Convertendo o Câmbio
+##     Armazém do Inter
+
 ### 	A Competição
-### 	Convertendo o Câmbio
-### 	Objetivos
-### 	Pontuando com Cristais
-### 	Vencedor
+## 	Objetivos
+## 	Pontuando com Cristais
+## 	Vencedor
