@@ -8,7 +8,7 @@ Em seu perfil o jogador poderá acessar sua pontuação individual, a pontuaçã
 ####     QR Codes
 #### 	Badges
 No planeta alfa suas proezas são marcadas com Badges.
-Seja você um caçador de troféus específicos, ou um entusiasta desbravador de novas experiências, a cada desafio bem sucedido suas conquistas são recompensadas com insígnias. Assim como as medalhas de um campeão, seus Badges contam sua trajetória, contam quem você é e o que realizou no evento.
+Seja você um caçador de troféus específicos, ou um entusiasta desbravador de novas experiências, a cada desafio bem sucedido suas conquistas são recompensadas com insígnias. Assim como as medalhas de um campeão, seus Badges contam sua trajetória, contam quem você é e o que realizou no evento, contam suas proezas e realizações enquanto indivíduo e competidor!
 
 ### 	BetaCoins: Como Utilizar 
 O BetaCoin é a moeda oficial da cidade Beta. Todas as trasações monetárias são feitas com ela, desde a compra de itens no bazar quanto fichas para as festas!
@@ -16,6 +16,8 @@ O BetaCoin é a moeda oficial da cidade Beta. Todas as trasações monetárias s
 ####     Armazém do Inter
 
 ### 	A Competição
+Os jogadores serão divididos em 3 grupos e competirão para salvarem o planeta Alfa. Ao participarem de atividades tradicionais como palestras e oficinas ganharão pontos para seu grupo, porém, a maior pontuação virá de atividades extraordinárias em que os grupos competirão de diversas formas, como desvendando enigmas e batalhando em jogos...
 #### 	Objetivos
 #### 	Pontuando com Cristais
+As atividades do evento recompensarão participantes e vencedores com Cristais para os grupos, cada grupo terá um cristal específico com sua cor sendo verde, vermelho ou azul
 #### 	Vencedor
