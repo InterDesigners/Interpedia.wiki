@@ -2,7 +2,7 @@
 ### Saiba aqui todas as informações sobre como jogar o Interdesigners Beta!
 
 
-##     Beta Pass
+##     BetaDEX
 Todos seres vindos de fora do planeta Alfa são cadastrados no BDEE (Banco de Dados de Extrangeiros e Extralfanos). Com os seres humanos não seria diferente... cada um recebe um passaporte exclusivo e intransferível, como um visto de permanência...  Nele estão contidas todas informações necessárias para sua jornada !!
 
 > **Atenção:** este será seu único documento válido na Cidade de Beta !! Cuide muito bem dele !!
