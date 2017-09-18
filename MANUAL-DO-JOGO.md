@@ -11,7 +11,6 @@ _ver [[Beta Starter Pack|Beta Starter Pack]]_
 
 ####     QR Codes
 
-
 ##     Perfil Pessoal 
 Cada jogador terá seu perfil online hosteado no google sheets (é recomendado baixar o app) acessado pelo QR code em seu crachá.
 Sua informações pessoais são uma foto, link para facebook, instagram e behance (não obrigatório). 
