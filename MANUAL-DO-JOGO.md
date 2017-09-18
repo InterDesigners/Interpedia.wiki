@@ -7,7 +7,7 @@ Todos seres vindos de fora do [planeta Alfa](https://github.com/InterDesigners/I
 
 > **Atenção:** este será seu único documento válido na [Cidade de Beta](https://github.com/InterDesigners/Interpedia/wiki/PT.-5:-I-Revolu%C3%A7%C3%A3o-Tecnol%C3%B3gica---A-Ascens%C3%A3o-de-Beta.) !! Cuide muito bem dele !!
 
-_ver [[Starter Pack|Starter Pack]]_
+_ver [[Beta Starter Pack|Beta Starter Pack]]_
 
 ####     QR Codes
 
