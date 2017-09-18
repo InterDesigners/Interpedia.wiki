@@ -1,7 +1,18 @@
 ![](https://interdesigners.files.wordpress.com/2017/07/giphy5.gif?w=1020)
 ### Saiba aqui todas as informações sobre como jogar o Interdesigners Beta!
 
-##     Perfil Pessoal
+
+##     Beta Pass
+Todos seres vindos de fora do planeta Alfa são cadastrados no BDEE (Banco de Dados de Extrangeiros e Extralfanos). Com os seres humanos não seria diferente... cada um recebe um passaporte exclusivo e intransferível, como um visto de permanência...  Nele estão contidas todas informações necessárias para sua jornada !!
+
+> **Atenção:** este será seu único documento válido na Cidade de Beta !! Cuide muito bem dele !!
+
+_ver [[Starter Pack|Starter Pack]]_
+
+####     QR Codes
+
+
+##     Perfil Pessoal 
 Cada jogador terá seu perfil online hosteado no google sheets (é recomendado baixar o app) acessado pelo QR code em seu crachá.
 Sua informações pessoais são uma foto, link para facebook, instagram e behance (não obrigatório). 
 Em seu perfil o jogador poderá acessar sua pontuação individual, a pontuação geral dos grupos, a programação das atividades do evento, as BetaNews para se manter atualizado, um mural de recados para comunicação entre jogadores e um mapa da unesp.
@@ -13,6 +24,7 @@ Seja você um caçador de troféus específicos, ou um entusiasta desbravador de
 ## 	BetaCoins: Como Utilizar 
 O BetaCoin é a moeda oficial da cidade Beta. Todas as trasações monetárias são feitas com ela, desde a compra de itens no bazar quanto fichas para as festas!
 #### 	Convertendo o Câmbio
+
 ####     Armazém do Inter
 
 ## 	A Competição
