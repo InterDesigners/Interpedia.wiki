@@ -11,7 +11,7 @@ Foi uma época conturbada.
 
 Várias invasões começaram a acontecer e as guerras foram frequentes. Até que um cidadão de uma grande aldeia organizou uma trégua entre todas as aldeias de alevinos e chamou-as para um acordo mundial. Esse dia ficou conhecido como o Dia da Trégua, quando todos os líderes de todas as comunidades do [[Planeta Alfa|PT. I: A Gênesis do Planeta Alfa.]] concordaram entre si que se uniriam e construiriam uma grande cidade, que seria a única cidade presente no planeta, evitando assim que novas guerras acontecessem.  
 
-Anos se passaram e a cidade de Beta hoje prospera, abrigando todos os peixes do [[Planeta Alfa|PT. I: A Gênesis do Planeta Alfa.]], vivendo principalmente do comércio intergaláctico de Alga abissal e da energia que retira das Gemas RGB presentes em seu subsolo. Continua sendo a única cidade presente no planeta, sendo expressamente proibida a divisão da sociedade Betiana em outros núcleos de moradia, uma vez que o acordo feito durante o Dia da Trégua é inquebrável.
+Anos se passaram e a cidade de Beta hoje prospera, abrigando todos os peixes do [[Planeta Alfa|PT. I: A Gênesis do Planeta Alfa.]], vivendo principalmente do comércio intergaláctico de Alga abissal e da energia que retira das [[Gemas RGB|PT. 4: A Ciência e as Gemas Vitais   O Nascimento de Peixoto.]] presentes em seu subsolo. Continua sendo a única cidade presente no planeta, sendo expressamente proibida a divisão da sociedade Betiana em outros núcleos de moradia, uma vez que o acordo feito durante o Dia da Trégua é inquebrável.
 
 
 ![](https://interdesigners.files.wordpress.com/2017/08/200w_d-8.gif?w=1082&h=826)
