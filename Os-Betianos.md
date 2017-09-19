@@ -2,4 +2,4 @@ Os Betianos habitam o [[Planeta Alfa|PT. I: A Gênesis do Planeta Alfa.]], cidad
 
 > Vivem em sociedade, mais acostumados a andar em bandos, uma vida em cardumes.  Sua sociedade enxuta de apenas uma cidade no planeta inteiro impõe normas sociais raramente quebradas pelos seus membros, fazendo dos Betianos seres bem conformados com a vida que levam.
 
-Aqueles que não seguem as normas ou burlam os padrões impostos fogem às expectativas da comunidade de Beta. Tanto o [[Planeta Alfa|PT. I: A Gênesis do Planeta Alfa.]]quanto a [[cidade Beta|PT. 5: I Revolução Tecnológica   A Ascensão de Beta.]] seguem sua ordem social normalmente, segregando ou ridicularizando os poucos que se incomodam com ela à ponto de mostrar para os outros com o que não concordam. 
+Aqueles que não seguem as normas ou burlam os padrões impostos fogem às expectativas da comunidade de Beta. Tanto o [[Planeta Alfa|PT. I: A Gênesis do Planeta Alfa.]] quanto a [[cidade Beta|PT. 5: I Revolução Tecnológica   A Ascensão de Beta.]] seguem sua ordem social normalmente, segregando ou ridicularizando os poucos que se incomodam com ela à ponto de mostrar para os outros com o que não concordam. 
