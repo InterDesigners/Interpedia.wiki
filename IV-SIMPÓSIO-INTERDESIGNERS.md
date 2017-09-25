@@ -1,6 +1,10 @@
 ![](https://scontent.fbau2-1.fna.fbcdn.net/v/t1.0-9/20882671_1622912441081901_4042312586046843014_n.jpg?oh=e70f71393b7b6a99b4ae01c9c0c37c18&oe=5A6131B0)
 # SIMPÓSIO INTERDESIGNERS  
 
+### Arquivos Úteis
+### Passo a Passo
+### Eixos Temáticos
+
 ## Arquivos Úteis 
 
 * ANAIS DO IV SIMPÓSIO
@@ -31,3 +35,69 @@ DIRETRIZES JUNTO COM A CORREÇÃO!
 PROGRAMAÇÃO! :) 
 9. RECEBA OS ANAIS!
 
+## Eixos Temáticos  
+
+### I - Comunicação Social;
+
+PP/RP/MKT/JORNALISMO/RÁDIO
+
+
+### II - Design Digital;
+
+WEB/UI/UX/SERVIÇOS/APPS
+
+
+### III - Design Gráfico e Editorial;
+
+PUBLICAÇÃO/PROJETOS GRÁFICOS
+
+
+### IV - Design da Informação;
+
+INFOGRÁFICOS/MODELOS DE GESTÃO
+
+
+### V - Design de Produto;
+
+PROTOTIPAGEM/CURADORIA/TEÓRICO
+
+
+### VI - Design Social,Sustentável e Inclusivo;
+
+PROJETOS 2,5/SUSTENTABILIDADE/IMPACTO SOCIAL
+
+
+### VII - Design Têxtil e de Vestuário;
+
+ADORNOS/PROJETOS DE MODA/CURADORIA/DESFILE.
+
+
+### VIII - Economia Criativa;
+
+BITCOINS/ECONOMIA COMPARTILHADA/NOVOS MODELOS.
+
+
+### IX - Ergonomia e Acessibilidade;
+
+REDESIGN/NOVOS PROJETOS/CASES.
+
+
+### X - Gestão, Materiais e Processos;
+
+CASES DE GESTÃO EM DESIGN, NOVOS MATERIAIS/REUTILIZAÇÃO/RESSIGNIFICAÇÃO/NOVOS MEIOS DE
+PRODUÇÃO.
+
+
+### XI - Projeto Contemporâneo,
+
+CURADORIA/METODOLOGIAS/PEÇAS/TEORIA
+
+
+### XII - Projeto Arquitetônico,
+
+INTERIORES, PROJETOS PARA ESPAÇO PÚBLICO, ARQUITETURA e SERVIÇOS.
+
+
+### XIII - Open Design & Inovação Aberta
+
+PROJETOS DE INOVAÇÃO ABERTA/GAMEFICAÇÃO/MULTIDISCIPLINARIDADE
