@@ -4,7 +4,7 @@
 
 ## [HISTÓRIA](https://github.com/InterDesigners/Interpedia/wiki/A-HIST%C3%93RIA)
 
-## [LINKS ÚTEIS](https://github.com/InterDesigners/Interpedia/wiki/LINKS-%C3%9ATEIS)
+## [EDITAIS](https://github.com/InterDesigners/Interpedia/wiki/EDITAIS)
 
 ## [PERSONAGENS](https://github.com/InterDesigners/Interpedia/wiki/PERSONAGENS)
 
