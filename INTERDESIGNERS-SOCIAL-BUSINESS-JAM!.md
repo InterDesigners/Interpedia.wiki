@@ -3,6 +3,10 @@
 # Bem vindo ao Interdesigners Social Business JAM! 
 O evento/jogo **Business To Business** que integra a programação do [INTERDESIGNERS Beta](https://www.facebook.com/events/1490320024349779/), edição de 2017!
 
+### [INSCRIÇÃO ENCONTRISTA](https://github.com/InterDesigners/Interpedia/wiki/INSCRI%C3%87%C3%83O-ENCONTRISTA):
+### [INSCRIÇÃO EJ](https://github.com/InterDesigners/Interpedia/wiki/INSCRI%C3%87%C3%83O-EJ):
+### INGRESSO EMPRESA
+
 ## JOGADORES:
 ENCONTRISTAS, EJs, UNIVERSIDADES, EMPRESAS, ORGANIZAÇÕES e GOVERNO, 
 juntos pelo Desenvolvimento Social Sustentável! 
@@ -23,7 +27,8 @@ Portanto, a parceria de trabalho entre os grupos acima resulta
 
 ### E O ENCONTRISTA? 
 O Aventureiro, Encontrista inscrito no Interdesigners e respectivamente, no ISBJ 2017, se encontrará na quinta feira com Os Guias, e serão alocados em grupos com um respectivo mentor da EJ, e participarão em conjunto de uma imersão de conteúdo, proposto pelo Interdesigners Beta e por parceiros, bem como as próprias EJs, para que os grupos possam desenvolver soluções para os projetos. Oficinas como **Design Thinking, Social Business Model CANVAS, Elevator Pitch, Design Como Inovação Social** e outros temas, que levam em consideração o panorâma socioeconômico atual, que não preza apenas pelo crescimento econômico, e sim pelo desenvolvimento social sustentável!
-Possibilitando a apresentação do trabalho desenvolvido na sexta feira, para que possa ser documentado e enviado para A RESISTÊNCIA, livre de custo, encerrando assim a história por trás do Interdesigners Beta, disponível em http://www.interdesigners.wordpress.com/ 
+Possibilitando a apresentação do trabalho desenvolvido na sexta feira, para que possa ser documentado e enviado para A RESISTÊNCIA, livre de custo, encerrando assim a história por trás do Interdesigners Beta, disponível em:
+## [A HISTÓRIA](https://github.com/InterDesigners/Interpedia/wiki/A-HIST%C3%93RIA) 
 
 ## QUANDO? 
 DURANTE O XIX INTERDESIGNERS, ENTRE 15 E 17 DE NOVEMBRO DE 2017, COMO PROGRAMAÇÃO PARALELA!
