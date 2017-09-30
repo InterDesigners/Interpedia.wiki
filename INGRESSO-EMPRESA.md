@@ -11,7 +11,7 @@
 
 O Ingresso que as Empresas Parceiras podem adquirir para participar do [Interdesigners Social Business JAM!](https://github.com/InterDesigners/Interpedia/wiki/INTERDESIGNERS-SOCIAL-BUSINESS-JAM!) possuem modalidades. Confira abaixo como participar!
 
-## NOVO JOGADOR
+## [NOVO JOGADOR](https://github.com/InterDesigners/Interpedia/wiki/NOVO-JOGADOR)
 ## EXPLORADOR
 ## AVENTUREIRO
 ## PROFISSIONAL
