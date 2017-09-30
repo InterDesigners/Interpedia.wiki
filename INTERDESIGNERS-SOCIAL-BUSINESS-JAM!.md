@@ -6,7 +6,7 @@ O evento/jogo **Business To Business** que integra a programação do [INTERDESI
 # COMO PARTICIPAR?
 ## [INSCRIÇÃO ENCONTRISTA](https://github.com/InterDesigners/Interpedia/wiki/INSCRI%C3%87%C3%83O-ENCONTRISTA)
 ## [INSCRIÇÃO EJ](https://github.com/InterDesigners/Interpedia/wiki/INSCRI%C3%87%C3%83O-EJ)
-## [INGRESSO EMPRESA](https://github.com/InterDesigners/Interpedia/wiki/INGRESSO-EMPRESA/_edit)
+## [INGRESSO EMPRESA](https://github.com/InterDesigners/Interpedia/wiki/INGRESSO-EMPRESA/)
 
 ## JOGADORES:
 ENCONTRISTAS, EJs, UNIVERSIDADES, EMPRESAS, ORGANIZAÇÕES e GOVERNO, 
