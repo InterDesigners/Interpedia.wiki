@@ -7,11 +7,11 @@
 - **Solução inovadora para problemas** relacionados à gestão, inovação, comunicação e Design, apresentados com **100% de**
 **SUBSÍDIO.** 
 
-
+### [INSCREVA-SE JÁ!](https://docs.google.com/forms/d/e/1FAIpQLSfXFuBiaqM8vIlngFk1Yefb91aeNh8qmu_eYFO2zVVkfHWMaw/viewform?usp=sf_link)
 
 O Ingresso que as Empresas Parceiras podem adquirir para participar do [Interdesigners Social Business JAM!](https://github.com/InterDesigners/Interpedia/wiki/INTERDESIGNERS-SOCIAL-BUSINESS-JAM!) possuem modalidades. Confira abaixo como participar!
 
 ## [NOVO JOGADOR](https://github.com/InterDesigners/Interpedia/wiki/NOVO-JOGADOR)
-## EXPLORADOR
-## AVENTUREIRO
-## PROFISSIONAL
+## [EXPLORADOR](https://github.com/InterDesigners/Interpedia/wiki/EXPLORADOR)
+## [AVENTUREIRO](https://github.com/InterDesigners/Interpedia/wiki/AVENTUREIRO)
+## [PROFISSIONAL](https://github.com/InterDesigners/Interpedia/wiki/PROFISSIONAL)
