@@ -19,7 +19,7 @@ Através de um sorteio demanda da Resistência vs. oferta de know how dos Guias,
 Além disso, também devem decidir em conjunto com seu respectivo parceiro da RESISTÊNCIA, um dos 17 OBJETIVOS DE DESENVOLVIMENTO SUSTENTÁVEL - SDGs, que serão facilitados pela AIESEC in Brazil - LC Bauru, para adotarem ao projeto, que também deve agir em prol do Objetivo selecionado.
 
 Portanto, a parceria de trabalho entre os grupos acima resulta 
-(Na quarta feira, dia 15/11), em **um PROJETO DE: IMPACTO SOCIAL (SETOR 2,5), ATUANDO DIRETAMENTE EM PROL DO DESENVOLVIMENTO SOCIAL SUSTENTÁVEL! - ONDE TODO MUNDO SAI GANHANDO! **
+(Na quarta feira, dia 15/11), em **um PROJETO DE: IMPACTO SOCIAL (SETOR 2,5), ATUANDO DIRETAMENTE EM PROL DO DESENVOLVIMENTO SOCIAL SUSTENTÁVEL! - ONDE TODO MUNDO SAI GANHANDO!**
 
 ### E O ENCONTRISTA? 
 O Aventureiro, Encontrista inscrito no Interdesigners e respectivamente, no ISBJ 2017, se encontrará na quinta feira com Os Guias, e serão alocados em grupos com um respectivo mentor da EJ, e participarão em conjunto de uma imersão de conteúdo, proposto pelo Interdesigners Beta e por parceiros, bem como as próprias EJs, para que os grupos possam desenvolver soluções para os projetos. Oficinas como Design Thinking, Social Business Model CANVAS, Elevator Pitch, Design Como Inovação Social e outros temas, que levam em consideração o panorâma socioeconômico atual, que não preza apenas pelo crescimento econômico, e sim pelo desenvolvimento social sustentável!
