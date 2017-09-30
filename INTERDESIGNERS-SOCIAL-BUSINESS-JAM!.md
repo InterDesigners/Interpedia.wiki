@@ -3,9 +3,10 @@
 # Bem vindo ao Interdesigners Social Business JAM! 
 O evento/jogo **Business To Business** que integra a programação do [INTERDESIGNERS Beta](https://www.facebook.com/events/1490320024349779/), edição de 2017!
 
+## COMO PARTICIPAR?
 ### [INSCRIÇÃO ENCONTRISTA](https://github.com/InterDesigners/Interpedia/wiki/INSCRI%C3%87%C3%83O-ENCONTRISTA):
 ### [INSCRIÇÃO EJ](https://github.com/InterDesigners/Interpedia/wiki/INSCRI%C3%87%C3%83O-EJ):
-### INGRESSO EMPRESA
+### [INGRESSO EMPRESA](https://github.com/InterDesigners/Interpedia/wiki/INGRESSO-EMPRESA/_edit)
 
 ## JOGADORES:
 ENCONTRISTAS, EJs, UNIVERSIDADES, EMPRESAS, ORGANIZAÇÕES e GOVERNO, 
