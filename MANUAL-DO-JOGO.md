@@ -9,7 +9,8 @@ Todos seres vindos de fora do [planeta Alfa](https://github.com/InterDesigners/I
 
 _ver [[Beta Starter Pack|Beta Starter Pack]]_
 
-####     QR Codes
+####     QR Codes   
+Após muitos estudos, [os cientistas de Beta](https://github.com/InterDesigners/Interpedia/wiki/Os-Cientistas-e-a-equipe-de-Roberto-Peixoto) conseguiram desenvolver um portal interdimensional ligando o mundo físico ao virtual.
 
 ##     Perfil Pessoal 
 Cada jogador terá seu perfil online hosteado no google sheets (é recomendado baixar o app) acessado pelo QR code em seu crachá.
