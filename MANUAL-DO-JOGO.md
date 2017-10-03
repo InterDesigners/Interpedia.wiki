@@ -10,7 +10,7 @@ Todos seres vindos de fora do [planeta Alfa](https://github.com/InterDesigners/I
 _ver [[Beta Starter Pack|Beta Starter Pack]]_
 
 ####     QR Codes   
-![](http://gph.is/Mi0wHi)   
+![](https://media.giphy.com/media/2X9KCY4LGV9ok/giphy-downsized.gif)   
 Após muitos estudos, os [cientistas de Beta](https://github.com/InterDesigners/Interpedia/wiki/Os-Cientistas-e-a-equipe-de-Roberto-Peixoto) conseguiram desenvolver um portal interdimensional ligando o mundo físico ao mundo virtual. Apesar da [aparência esquisita](https://8od5te9jgotn.wordpress.com/) e das pesquisas ainda em fase de teste, a sociedade em [Beta](https://github.com/InterDesigners/Interpedia/wiki/PT.-5:-I-Revolu%C3%A7%C3%A3o-Tecnol%C3%B3gica---A-Ascens%C3%A3o-de-Beta.) se organiza a partir deles.
 
 
