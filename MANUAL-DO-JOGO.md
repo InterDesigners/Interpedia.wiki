@@ -5,14 +5,13 @@
 ##     BetaDEX
 Todos seres vindos de fora do [planeta Alfa](https://github.com/InterDesigners/Interpedia/wiki/PT.-I:-A-G%C3%AAnesis-do-Planeta-Alfa.) são cadastrados nos bancos de dados do [conselho cósmico](https://github.com/InterDesigners/Interpedia/wiki/CONSELHO-C%C3%93SMICO). Com os seres humanos não seria diferente... cada um receberá um passaporte exclusivo e intransferível, como um visto de permanência...  Nele estarão contidas todas informações necessárias para sua jornada !!
 
-> **Atenção:** este será seu único documento válido na [Cidade de Beta](https://github.com/InterDesigners/Interpedia/wiki/PT.-5:-I-Revolu%C3%A7%C3%A3o-Tecnol%C3%B3gica---A-Ascens%C3%A3o-de-Beta.) !! Cuide muito bem dele !!
+> **Atenção:** este será seu único documento válido na [Cidade de Beta](https://github.com/InterDesigners/Interpedia/wiki/PT.-5:-I-Revolu%C3%A7%C3%A3o-Tecnol%C3%B3gica---A-Ascens%C3%A3o-de-Beta.)! Cuide muito bem dele!
 
 _ver [[Beta Starter Pack|Beta Starter Pack]]_
 
 ####     QR Codes   
  Após muitos estudos, os [cientistas de Beta](https://github.com/InterDesigners/Interpedia/wiki/Os-Cientistas-e-a-equipe-de-Roberto-Peixoto) conseguiram desenvolver um portal interdimensional ligando o mundo físico ao mundo virtual. Apesar da [aparência esquisita](https://8od5te9jgotn.wordpress.com/) e das pesquisas ainda em fase de teste, a sociedade em [Beta](https://github.com/InterDesigners/Interpedia/wiki/PT.-5:-I-Revolu%C3%A7%C3%A3o-Tecnol%C3%B3gica---A-Ascens%C3%A3o-de-Beta.) se organiza a partir deles.   
 ![](https://media.giphy.com/media/2X9KCY4LGV9ok/giphy-downsized.gif)   
-> QR Inception
 
 
 ##     Perfil Pessoal 
