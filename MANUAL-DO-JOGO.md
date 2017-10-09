@@ -40,7 +40,7 @@ Os grandes líderes dos autointitulados _animais racionais_ concordam que esta �
 
 
 
-Sendo assim, jogadores serão divididos em 3 grupos de acordo com suas virtudes, representando as 3 Gemas do planeta Alfa: - a **Gema vermelha** com sua coragem, iniciativa e ímpeto,   
+Sendo assim, jogadores serão divididos em 3 grupos de acordo com suas virtudes, representando as 3 Gemas do planeta Alfa:    - a **Gema vermelha** com sua coragem, iniciativa e ímpeto,   
 - a **Gema verde** e sua resiliência, esperança e tenacidade e 
 - a **Gema azul**  com seu foco, astúcia e sagacidade.
 
