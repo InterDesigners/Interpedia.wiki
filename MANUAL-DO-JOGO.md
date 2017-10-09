@@ -7,7 +7,7 @@ Todos seres vindos de fora do [planeta Alfa](https://github.com/InterDesigners/I
 
 > **Atenção:** este será seu único documento válido na [Cidade de Beta](https://github.com/InterDesigners/Interpedia/wiki/PT.-5:-I-Revolu%C3%A7%C3%A3o-Tecnol%C3%B3gica---A-Ascens%C3%A3o-de-Beta.)! Cuide muito bem dele!
 
-<!--- _ver [[Beta Starter Pack|Beta Starter Pack]]_ --->
+<!--- _ver [[Beta Starter Pack|Beta Starter Pack]]_ (ESTÁ INVISÍVEL) --->
 
 ####     QR Codes
 Após muitos estudos, os [cientistas de Beta](https://github.com/InterDesigners/Interpedia/wiki/Os-Cientistas-e-a-equipe-de-Roberto-Peixoto) conseguiram desenvolver um portal interdimensional ligando o mundo físico ao mundo virtual. Apesar da [aparência esquisita](https://8od5te9jgotn.wordpress.com/) e das pesquisas ainda em fase de teste, a sociedade em [Beta](https://github.com/InterDesigners/Interpedia/wiki/PT.-5:-I-Revolu%C3%A7%C3%A3o-Tecnol%C3%B3gica---A-Ascens%C3%A3o-de-Beta.) se organiza a partir deles. 
@@ -20,15 +20,15 @@ Cada jogador terá seu perfil online hosteado no google sheets (é recomendado b
 Sua informações pessoais são uma foto e link para o perfil no facebook. 
 Em seu perfil o jogador poderá acessar sua pontuação individual, a pontuação geral dos grupos, a programação das atividades do evento, as BetaNews para se manter atualizado e um mapa da unesp.
 
-#### 	Badges
+<!--- #### 	Badges --->
 No planeta alfa suas proezas são marcadas com Badges.
 Seja você um caçador de troféus específicos, ou um entusiasta desbravador de novas experiências, a cada desafio bem sucedido suas conquistas são recompensadas com insígnias. Assim como as medalhas de um campeão, seus Badges contam sua trajetória, contam quem você é e o que realizou no evento, contam suas proezas e realizações enquanto indivíduo e competidor!
 
 ## 	BetaCoins: Como Utilizar 
 O BetaCoin é a moeda oficial da cidade Beta e tanto serão dadas como recompensa em atividades quanto trocadas pelo dinheiro terrestre (R$) na casa de câmbio intergalática. Todas as transações monetárias serão feitas com ela, desde a compra de itens no bazar quanto como fichas para as festas! 
-#### 	Convertendo o Câmbio
 
 ####     Armazém do Inter
+No Armazém será possível adquirir relíquias de Inters passados e comprar produtos de mercadores viajantes intergaláticos!
 
 ## 	A Competição
 Utilizando o oceano de informações que os humanos chamam de internet, [Peixoto](https://github.com/InterDesigners/Interpedia/wiki/Beto-Peixoto,-O-Peixe) analisou toda a história da humanidade e concluiu que na esmagadora maioria das vezes o meio de vida escolhido pelos habitantes do [planeta terra](http://www.ustream.tv/channel/iss-hdev-payload) é **a competição**.
@@ -40,9 +40,11 @@ Os grandes líderes dos autointitulados _animais racionais_ concordam que esta �
 
 
 
-Sendo assim, jogadores serão divididos em 3 grupos e competirão para salvarem o planeta Alfa. Ao participarem de atividades tradicionais como palestras e oficinas ganharão pontos para seu grupo, porém, a maior pontuação virá de atividades extraordinárias em que os grupos competirão de diversas formas, como desvendando enigmas e batalhando em jogos...
+Sendo assim, jogadores serão divididos em 3 grupos de acordo com suas virtudes, representando as 3 Gemas do planeta Alfa, a Gema vermelha com sua coragem, iniciativa e ímpeto, a Gema verde e sua resiliência, esperança e tenacidade e a Gema azul  com seu foco, astúcia e sagacidade. Os grupos competirão para desenvolver o conhecimento e tecnologia necessários para salvar o planeta Alfa da destruição. Ao participarem de atividades tradicionais como palestras e oficinas ganharão pontos para seu grupo, porém, atividades extraordinárias acontecerão em que os grupos competirão de diversas formas, como desvendando enigmas e batalhando em jogos em busca de honra, fama e fortuna!
 
-#### 	Objetivos
+#### 	Objetivo
+Devido ao mal uso de seus recursos naturais o Planeta Alfa está em desequilíbrio e a beira da destruição, cabe agora aos terráqueos compartilharem e aprimorarem seu conhecimento, atendendo ao pedido de socorro de Beto Peixoto, para trazerem soluções que possam evitar o fim dos betianos. Enquanto a solução definitiva não é descoberta, é preciso que os terráqueos produzam os cristais necessários para manter o portal dimensional aberto!
+
 #### 	Pontuando com Cristais
-As atividades do evento recompensarão participantes e vencedores com Cristais para os grupos, cada grupo terá um cristal específico com sua cor sendo verde, vermelho ou azul
+As atividades do evento recompensarão participantes e vencedores com Cristais para os grupos
 #### 	Vencedor
