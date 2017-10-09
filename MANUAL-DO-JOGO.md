@@ -18,7 +18,7 @@ Após muitos estudos, os [cientistas de Beta](https://github.com/InterDesigners/
 ##     Perfil Pessoal 
 Cada jogador terá seu perfil online hosteado no google sheets (é recomendado baixar o app) acessado pelo QR code em seu crachá.
 Sua informações pessoais são uma foto e link para o perfil no facebook. 
-Em seu perfil o jogador poderá acessar sua pontuação individual, a pontuação geral dos grupos, a programação das atividades do evento, as BetaNews para se manter atualizado e um mapa da unesp.
+Em seu perfil o jogador poderá acessar sua pontuação individual (Cristais), a pontuação geral dos grupos (Gemas), a programação das atividades do evento, as BetaNews para se manter atualizado e um mapa da unesp.
 
 <!--- #### 	Badges 
 No planeta alfa suas proezas são marcadas com Badges.
@@ -45,6 +45,6 @@ Sendo assim, jogadores serão divididos em 3 grupos de acordo com suas virtudes,
 #### 	Objetivo
 Devido ao mal uso de seus recursos naturais o Planeta Alfa está em desequilíbrio e a beira da destruição, cabe agora aos terráqueos compartilharem e aprimorarem seu conhecimento, atendendo ao pedido de socorro de Beto Peixoto, para trazerem soluções que possam evitar o fim dos betianos. Enquanto a solução definitiva não é descoberta, é preciso que os terráqueos produzam os cristais necessários para manter o portal dimensional aberto!
 
-#### 	Pontuando com Cristais
-As atividades do evento recompensarão participantes e vencedores com Cristais para os grupos
+#### 	Pontuando com Gemas e Cristais
+As atividades do evento recompensarão participantes e vencedores com Gemas fortalecendo e dando prestígio para seu grupo, além de Cristais dando influência pessoal para com os Betianos, que por sua vez, são gratos e sabem muito bem recompensar quem os ajuda!
 #### 	Vencedor
