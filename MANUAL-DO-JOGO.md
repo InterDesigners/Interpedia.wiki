@@ -33,8 +33,8 @@ O BetaCoin é a moeda oficial da cidade Beta. Todas as trasações monetárias s
 ## 	A Competição
 Utilizando o oceano de informações que os humanos chamam de internet, [Peixoto](https://github.com/InterDesigners/Interpedia/wiki/Beto-Peixoto,-O-Peixe) analisou toda a história da humanidade e concluiu que na esmagadora maioria das vezes o meio de vida escolhido pelos habitantes do [planeta terra](http://www.ustream.tv/channel/iss-hdev-payload) é **a competição**.
 
-> _"Os seres humanos são competitivos por natureza. Desde as tribos mais primitivas até os humanos atuais, a existência humana baseia-se em dividir-se em grupos e então competir..."
-> _[Peixoto, Beto](https://github.com/InterDesigners/Interpedia/wiki/Beto-Peixoto,-O-Peixe)
+> _"Os seres humanos são competitivos por natureza. Desde as tribos mais primitivas até os humanos atuais, a existência humana baseia-se em dividir-se em grupos e então competir..."_
+> _[Peixoto, Beto](https://github.com/InterDesigners/Interpedia/wiki/Beto-Peixoto,-O-Peixe)_
 
 
 Os jogadores serão divididos em 3 grupos e competirão para salvarem o planeta Alfa. Ao participarem de atividades tradicionais como palestras e oficinas ganharão pontos para seu grupo, porém, a maior pontuação virá de atividades extraordinárias em que os grupos competirão de diversas formas, como desvendando enigmas e batalhando em jogos...
