@@ -34,7 +34,8 @@ O BetaCoin é a moeda oficial da cidade Beta. Todas as trasações monetárias s
 Utilizando o oceano de informações que os humanos chamam de internet, [Peixoto](https://github.com/InterDesigners/Interpedia/wiki/Beto-Peixoto,-O-Peixe) analisou toda a história da humanidade e concluiu que na esmagadora maioria das vezes o meio de vida escolhido pelos habitantes do [planeta terra](http://www.ustream.tv/channel/iss-hdev-payload) é **a competição**.
 
 > _"Os seres humanos são competitivos por natureza. Desde as tribos mais primitivas até os [_Homo sapiens_](https://pt.wikipedia.org/wiki/Humano) atuais, a existência humana baseia-se em dividir-se em grupos e então competir...
-Os grandes líderes dos autointitulados _animais racionais_ concordam que esta é a maneira mais eficiente de construir a sociedade, afinal, a **a competição** faz com que nenhum dos grupos sintam-se acomodados em suas posições, fazendo com que desejem ser cada vez melhores."_   
+Os grandes líderes dos autointitulados _animais racionais_ concordam que esta é a maneira mais eficiente de construir a sociedade, afinal, **a competição** faz com que nenhum dos grupos sintam-se acomodados em suas posições, fazendo com que desejem ser cada vez melhores."_   
+>    
 > _[Peixoto, Beto](https://github.com/InterDesigners/Interpedia/wiki/Beto-Peixoto,-O-Peixe)_
 
 
