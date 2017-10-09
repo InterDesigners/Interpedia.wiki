@@ -1,6 +1,8 @@
 ![](https://interdesigners.files.wordpress.com/2017/07/interdesigners1.gif?w=920&h=383&crop=1)
   
-### INTERDESIGNERS BETA  
+## FAÇA PARTE DO INTERDESIGNERS!
+
+### EDITAIS ABERTOS ATÉ DIA 22/10!  
 
 * [EDITAL I - MONITORIA](https://docs.google.com/forms/d/e/1FAIpQLSdvRnfuYutJC1z0XG2AUhYsgppFX7lJH2prQ_jbYhSv6IyBSQ/viewform?usp=sf_link)
 * [EDITAL II - OFICINA](https://docs.google.com/forms/d/e/1FAIpQLSfZfJoophJod3rfM7OZT66XXTsvYemmlRXe_HoztfivVc60Gg/viewform?usp=sf_link)
