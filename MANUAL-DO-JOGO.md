@@ -20,9 +20,9 @@ Cada jogador terá seu perfil online hosteado no google sheets (é recomendado b
 Sua informações pessoais são uma foto e link para o perfil no facebook. 
 Em seu perfil o jogador poderá acessar sua pontuação individual, a pontuação geral dos grupos, a programação das atividades do evento, as BetaNews para se manter atualizado e um mapa da unesp.
 
-<!--- #### 	Badges --->
+<!--- #### 	Badges 
 No planeta alfa suas proezas são marcadas com Badges.
-Seja você um caçador de troféus específicos, ou um entusiasta desbravador de novas experiências, a cada desafio bem sucedido suas conquistas são recompensadas com insígnias. Assim como as medalhas de um campeão, seus Badges contam sua trajetória, contam quem você é e o que realizou no evento, contam suas proezas e realizações enquanto indivíduo e competidor!
+Seja você um caçador de troféus específicos, ou um entusiasta desbravador de novas experiências, a cada desafio bem sucedido suas conquistas são recompensadas com insígnias. Assim como as medalhas de um campeão, seus Badges contam sua trajetória, contam quem você é e o que realizou no evento, contam suas proezas e realizações enquanto indivíduo e competidor! --->
 
 ## 	BetaCoins: Como Utilizar 
 O BetaCoin é a moeda oficial da cidade Beta e tanto serão dadas como recompensa em atividades quanto trocadas pelo dinheiro terrestre (R$) na casa de câmbio intergalática. Todas as transações monetárias serão feitas com ela, desde a compra de itens no bazar quanto como fichas para as festas! 
