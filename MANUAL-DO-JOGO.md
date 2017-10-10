@@ -10,22 +10,22 @@ Todos seres vindos de fora do [planeta Alfa](https://github.com/InterDesigners/I
 <!--- _ver [[Beta Starter Pack|Beta Starter Pack]]_ (ESTÁ INVISÍVEL) --->
 
 ####     QR Codes
-Após muitos estudos, os [cientistas de Beta](https://github.com/InterDesigners/Interpedia/wiki/Os-Cientistas-e-a-equipe-de-Roberto-Peixoto) conseguiram desenvolver um portal interdimensional ligando o mundo físico ao mundo virtual. Apesar da [aparência esquisita](https://8od5te9jgotn.wordpress.com/) e das pesquisas ainda em fase de teste, a sociedade em [Beta](https://github.com/InterDesigners/Interpedia/wiki/PT.-5:-I-Revolu%C3%A7%C3%A3o-Tecnol%C3%B3gica---A-Ascens%C3%A3o-de-Beta.) se organiza a partir deles. 
+Após muitos estudos, os [cientistas de Beta](https://github.com/InterDesigners/Interpedia/wiki/Os-Cientistas-e-a-equipe-de-Roberto-Peixoto) conseguiram desenvolver um portal interdimensional ligando o mundo físico ao mundo virtual. Apesar da aparência esquisita e das pesquisas ainda em fase de teste[,](https://8od5te9jgotn.wordpress.com/) a sociedade em [Beta](https://github.com/InterDesigners/Interpedia/wiki/PT.-5:-I-Revolu%C3%A7%C3%A3o-Tecnol%C3%B3gica---A-Ascens%C3%A3o-de-Beta.) se organiza a partir deles. 
   
 ![](https://media.giphy.com/media/2X9KCY4LGV9ok/giphy-downsized.gif)   
 
 
-##     Perfil Pessoal 
+<!--- ##     Perfil Pessoal 
 Cada jogador terá seu perfil online hosteado no google sheets (é recomendado baixar o app) acessado pelo QR code em seu crachá.
 Sua informações pessoais são uma foto e link para o perfil no facebook. 
 Em seu perfil o jogador poderá acessar sua pontuação individual (Cristais), a pontuação geral dos grupos (Gemas), a programação das atividades do evento, as BetaNews para se manter atualizado e um mapa da unesp.
 
-<!--- #### 	Badges 
+ #### 	Badges 
 No planeta alfa suas proezas são marcadas com Badges.
 Seja você um caçador de troféus específicos, ou um entusiasta desbravador de novas experiências, a cada desafio bem sucedido suas conquistas são recompensadas com insígnias. Assim como as medalhas de um campeão, seus Badges contam sua trajetória, contam quem você é e o que realizou no evento, contam suas proezas e realizações enquanto indivíduo e competidor! --->
 
 ## 	BetaCoins
-O BetaCoin é a moeda oficial da cidade Beta e serão dadas tanto como recompensa em atividades quanto trocadas pelo dinheiro terrestre (R$) na casa de câmbio intergalática. Todas as transações monetárias serão feitas com ela, desde a compra de itens no bazar quanto como fichas para as festas! 
+O BetaCoin é a moeda oficial da cidade Beta e serão dadas tanto como recompensa em atividades quanto trocadas pelo dinheiro terrestre (R$) na casa de câmbio intergalática. Todas as transações monetárias serão feitas com ela, desde a compra de itens no bazar até fichas para as festas! 
 
 ####     Armazém do Inter
 No Armazém será possível adquirir relíquias de Inters passados e comprar produtos de mercadores viajantes intergaláticos!
