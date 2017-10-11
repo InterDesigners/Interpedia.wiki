@@ -25,6 +25,7 @@ No planeta alfa suas proezas são marcadas com Badges.
 Seja você um caçador de troféus específicos, ou um entusiasta desbravador de novas experiências, a cada desafio bem sucedido suas conquistas são recompensadas com insígnias. Assim como as medalhas de um campeão, seus Badges contam sua trajetória, contam quem você é e o que realizou no evento, contam suas proezas e realizações enquanto indivíduo e competidor! --->
 
 ## 	BetaCoins
+![](https://coincenter.org/theme/barffle/images/bitcoin.gif)
 O BetaCoin é a moeda oficial da cidade Beta e serão dadas tanto como recompensa em atividades quanto trocadas pelo dinheiro terrestre (R$) na casa de câmbio intergalática. Todas as transações monetárias serão feitas com ela, desde a compra de itens no bazar até fichas para as festas! 
 
 ####     Armazém do Inter
