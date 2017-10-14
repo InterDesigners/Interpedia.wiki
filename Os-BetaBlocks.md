@@ -1,5 +1,4 @@
-![](https://interdesigners.files.wordpress.com/2017/08/200w_d-18.gif?w=920)
-![](https://interdesigners.files.wordpress.com/2017/08/giphy-5.gif?w=920)
+
 
 # Alberta Lampréia- 
 ***
