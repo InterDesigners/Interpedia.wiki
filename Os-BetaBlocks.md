@@ -17,7 +17,6 @@ No terceiro ano da faculdade de Design. Extremamente criativa, estrategista e in
 
 # João Sardinha- 
 ***
-![](https://wattsupwiththat.files.wordpress.com/2010/11/wwf_fishman.jpg, 200, 400)
 Cursando o segundo ano de biologia, apaixonado pelo meio ambiente e pelos seres que nele vivem. Pretende atuar na área de ecologia quando se formar, ou em botânica, que são suas áreas favoritas. No início não estava tão engajado com os Betablocks, mas agora não compactua nem um pouco com o governo de Peixoto desde a descoberta da escassez dos recursos que ele causou;
 
 # Débora Merluza-
