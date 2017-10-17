@@ -41,8 +41,8 @@ Os grandes líderes dos autointitulados _animais racionais_ concordam que esta �
 
 Sendo assim, jogadores serão divididos em 3 grupos de acordo com suas virtudes, representando as 3 Gemas do planeta Alfa:   
 
--  **Gema vermelha** com sua coragem, iniciativa e ímpeto,   
-- a **Gema verde** e sua resiliência, esperança e tenacidade e 
+- ![](https://github.com/InterDesigners/Interpedia/blob/master/r_lap.gif) **Gema vermelha** com sua coragem, iniciativa e ímpeto,   
+- ![](https://github.com/InterDesigners/Interpedia/blob/master/g_lap.gif) **Gema verde** e sua resiliência, esperança e tenacidade e 
 - ![](https://github.com/InterDesigners/Interpedia/blob/master/b_lap.gif) **Gema azul**  com seu foco, astúcia e sagacidade.
 
  Os grupos competirão para desenvolver o conhecimento e tecnologia necessários para salvar o planeta Alfa da destruição. Ao participarem de atividades tradicionais como palestras e oficinas ganharão pontos para seu grupo, porém, atividades extraordinárias acontecerão em que os grupos competirão de diversas formas, como desvendando enigmas e batalhando em jogos em busca de honra, fama e fortuna!
