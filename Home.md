@@ -1,6 +1,6 @@
 ![](https://interdesigners.files.wordpress.com/2017/07/conhec3a7a-beta1.gif?w=920&h=383&crop=1)
 
-# Bem Vindo à Interpedia!
+# Bem Vindo à Interpedia !
 
 ## [HISTÓRIA](https://github.com/InterDesigners/Interpedia/wiki/A-HIST%C3%93RIA)
 
