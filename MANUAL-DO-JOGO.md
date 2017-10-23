@@ -53,7 +53,7 @@ Devido ao mal uso de seus recursos naturais o [Planeta Alfa](https://github.com/
 #### 	Pontuação e Gemas
 ![](https://raw.githubusercontent.com/InterDesigners/Interpedia/master/r_bruto.gif)
 ![](https://raw.githubusercontent.com/InterDesigners/Interpedia/master/g_bruto.gif)
-![](https://raw.githubusercontent.com/InterDesigners/Interpedia/master/b_bruto.gif)
+![](https://raw.githubusercontent.com/InterDesigners/Interpedia/master/b_bruto.gif)   
 Cada atividade do [Interdesigners Beta](interdesigners.wordpress.com) recompensa os participantes e vencedores com Gemas, fortalecendo e dando prestígio para seu grupo, além de aumentar sua pontuação individual dando influência para com os [Betianos](https://github.com/InterDesigners/Interpedia/wiki/Os-Betianos), que por sua vez, são gratos e sabem muito bem recompensar quem os ajuda!
 #### 	Vencedor
 
