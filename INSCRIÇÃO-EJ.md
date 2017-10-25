@@ -12,4 +12,4 @@ de empresas.
 - 1 PUBLICAÇÃO NO FACEBOOK NA PÁGINA http://fb.me/interdesigners/ +
 - MARCA EM UM CANAL DE ESCOLHA: [CLIQUE AQUI E VEJA OS CANAIS DO INTERDESIGNERS 2017!](https://github.com/InterDesigners/Interpedia/wiki/CANAIS-DO-INTERDESIGNERS-BETA-2017)
 
-### - INSCREVA-SE GRATUITAMENTE AQUI! - [CLIQUE NESTE LINDO LINK](https://docs.google.com/forms/d/1qRsIwkuT9tpQBdMoj7qhScdVNditVjewkrKB73N4etE/edit)
+### - INSCREVA-SE GRATUITAMENTE AQUI! - [CLIQUE NESTE LINDO LINK](https://goo.gl/forms/GNRWjkxdJaxhBXQ52)
