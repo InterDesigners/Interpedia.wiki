@@ -11,12 +11,11 @@ O evento/jogo **Business To Business** que integra a programação do [INTERDESI
 ## [INSCRIÇÃO EMPRESA](https://github.com/InterDesigners/Interpedia/wiki/INGRESSO-EMPRESA/)
 
 # COMO FUNCIONA? 
+O ISBJ! é uma rodada de negócios que acontece em 3 etapas, atendimento às empresas, capacitação e desenvolvimento de projetos para soluções empresariais, em prol do desenvolvimento social sustentável, tendo como foco o crescimento econômico dos clientes atendidos e a Agenda para 2030 da Organização das Nações Unidas.
 
 ## JOGADORES:
 ENCONTRISTAS, EJs, UNIVERSIDADES, EMPRESAS, ORGANIZAÇÕES e GOVERNO, 
 juntos pelo Desenvolvimento Social Sustentável! 
-
-##  PREMIAÇÃO: EM BREVE
 
 ## EMPRESAS, SECRETARÍAS E GOVERNO - A RESISTÊNCIA.
 Apresentam gratuitamente uma problemática que gostariam de solucionar, com caráter ligado à gestão, design, comunicação, mercado, desenvolvimento de metas, produtos e afins, e elaboram em conjunto com parceiros Juniores, o briefing de um projeto para solucionar o problema em questão.
