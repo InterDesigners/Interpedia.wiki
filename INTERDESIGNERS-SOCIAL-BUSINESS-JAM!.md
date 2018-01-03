@@ -3,7 +3,7 @@
 # Bem vindo ao Interdesigners Social Business JAM! 
 O evento/jogo **Business To Business** que integra a programação do [INTERDESIGNERS Beta](https://www.facebook.com/events/1490320024349779/), edição de 2017! O ISBJ! 2017 é uma Rodada de Negócios Sociais, que  tem por objetivos a união entre mercado, universidades, comunidade e governo, em busca de diretrizes de projeto em comum para o desenvolvimento social sustentável!
 
-# [PROGRAMAÇÃO](https://github.com/InterDesigners/Interpedia/wiki/PROGRAMA%C3%87%C3%83O-ISBJ!)
+# [PROGRAMAÇÃO](https://issuu.com/interdesignersbeta/docs/booklet_20interdesigners_20social_2)
 
 # COMO PARTICIPAR:
 ## [INSCRIÇÃO ENCONTRISTA](https://www.sympla.com.br/interdesigners-beta__202201)
