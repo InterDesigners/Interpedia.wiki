@@ -25,14 +25,16 @@ O evento, que possui 3 etapas, acontece entre os dias 15 e 17 de Novembro/2017.
 
 ### II - ENCONTRISTAS E EJS:
 
-- Capacitação em Design para o Desenvolvimento Sustentável para soluções de problemas.
-- Sessão de Brainstorm e Desenvolvimento dos escopos de Projetos.
+- Formação de Grupo de Trabalho
+- Capacitação em Design para o Desenvolvimento Sustentável para soluções de problemas
+- Sessão de Brainstorm e Desenvolvimento dos escopos de Projetos
+- Inserção da Demanda Social baseada no OD escolhido (ONU)
 
 ### IV - EJS E EMPRESAS:
 
 - Apresentação dos termos de referência
 - Contrato
-- Desenvolvimento dos projetos em conjunto.
+- Desenvolvimento dos projetos em conjunto
 
 ## EMPRESAS - CLIENTES
 Apresentam gratuitamente uma problemática que gostariam de solucionar, com caráter ligado à gestão, design, comunicação, mercado, desenvolvimento de metas, produtos e afins, e elaboram em conjunto com parceiros Juniores, o briefing de um projeto para solucionar o problema em questão.
@@ -44,7 +46,7 @@ Através de um café de negócios, as duas esferas se reunem para estabelecer a 
 Além disso, também devem decidir em conjunto com seu respectivo parceiro da [RESISTÊNCIA, um dos 17 OBJETIVOS DE DESENVOLVIMENTO SUSTENTÁVEL - SDGs](http://www.sdgfund.org/sites/default/files/styles/inline_cropped/public/sdgs.png?itok=bovMDsau), que serão facilitados pela AIESEC in Brazil - LC Bauru, para adotarem ao projeto, que também deve agir em prol do Objetivo selecionado.
 
 Portanto, a parceria de trabalho entre os grupos acima resulta 
-(Na quarta feira, dia 15/11), em **um PROJETO DE: IMPACTO SOCIAL (SETOR 2,5), ATUANDO DIRETAMENTE EM PROL DO DESENVOLVIMENTO SOCIAL SUSTENTÁVEL! - ONDE TODO MUNDO SAI GANHANDO!**
+(Na quarta feira, dia 15/11), em um PROJETO DE: IMPACTO SOCIAL (SETOR 2,5), ATUANDO DIRETAMENTE EM PROL DO DESENVOLVIMENTO SOCIAL SUSTENTÁVEL! - ONDE TODO MUNDO SAI GANHANDO.
 
 ## ENCONTRISTA - AVENTUREIRO 
 O Aventureiro, Encontrista inscrito no Interdesigners e respectivamente, no ISBJ 2017, se encontrará na quinta feira com Os Guias, e serão alocados em grupos com um respectivo mentor da EJ, e participarão em conjunto de uma imersão de conteúdo, proposto pelo Interdesigners Beta e por parceiros, bem como as próprias EJs, para que os grupos possam desenvolver soluções para os projetos. Oficinas como **Design Thinking, Social Business Model CANVAS, Elevator Pitch, Design Como Inovação Social** e outros temas, que levam em consideração o panorâma socioeconômico atual, que não preza apenas pelo crescimento econômico, e sim pelo desenvolvimento social sustentável!
