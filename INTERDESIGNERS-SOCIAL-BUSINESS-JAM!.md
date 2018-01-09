@@ -1,7 +1,7 @@
 ![](https://interdesigners.files.wordpress.com/2017/09/giphy.gif?w=920)
 
 # Bem vindo ao Interdesigners Social Business JAM! 
-O jogo **Business To Business** que integra a programação do [INTERDESIGNERS Beta](https://github.com/InterDesigners/Interpedia/wiki/A-HIST%C3%93RIA), [Edição de 2017!](https://www.facebook.com/events/1490320024349779/)
+O jogo ***B2B*** que integra a programação do [INTERDESIGNERS Beta](https://github.com/InterDesigners/Interpedia/wiki/A-HIST%C3%93RIA), [Edição de 2017!](https://www.facebook.com/events/1490320024349779/)
 
 O ISBJ! 2017 é uma Rodada de Negócios Sociais, que  tem por objetivo a união entre a ONU, o mercado, universidade e comunidades, em busca de diretrizes de projeto em comum para o desenvolvimento social sustentável
 
