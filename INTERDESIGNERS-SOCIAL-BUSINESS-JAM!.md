@@ -27,10 +27,10 @@ O evento, que possui 3 etapas, acontece entre os dias 15 e 17 de Novembro/2017.
 
 - Formação de Grupo de Trabalho
 - Capacitação em Design para o Desenvolvimento Sustentável para soluções de problemas
-- Sessão de Brainstorm e Desenvolvimento dos escopos de Projetos
 - Inserção da Demanda Social baseada no OD escolhido (ONU)
+- Sessão de Brainstorm e Desenvolvimento dos escopos de Projetos
 
-### IV - EJS E EMPRESAS:
+### IV - GRUPOS E EMPRESAS:
 
 - Apresentação dos termos de referência
 - Contrato
