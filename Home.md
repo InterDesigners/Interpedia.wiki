@@ -2,18 +2,18 @@
 
 # Bem Vindo à Interpedia !
 
-## [HISTÓRIA](https://github.com/InterDesigners/Interpedia/wiki/A-HIST%C3%93RIA)
+## [#PRESSPlay](https://github.com/InterDesigners/Interpedia/wiki/%23PressPlay)
 
-## [EDITAIS](https://github.com/InterDesigners/Interpedia/wiki/EDITAIS)
+## [HISTÓRIA](https://github.com/InterDesigners/Interpedia/wiki/A-HIST%C3%93RIA)
 
 ## [PERSONAGENS](https://github.com/InterDesigners/Interpedia/wiki/PERSONAGENS)
 
 ## [MANUAL DO JOGO](https://github.com/InterDesigners/Interpedia/wiki/MANUAL-DO-JOGO)
 
-## [#PRESSPlay](https://github.com/InterDesigners/Interpedia/wiki/%23PressPlay)
-
-## [ISBJ - SOCIAL BUSINESS JAM](https://github.com/InterDesigners/Interpedia/wiki/INTERDESIGNERS-SOCIAL-BUSINESS-JAM!)
+## [EDITAIS](https://github.com/InterDesigners/Interpedia/wiki/EDITAIS)
 
 ## [IV SIMPÓSIO INTERDESIGNERS](https://github.com/InterDesigners/Interpedia/wiki/IV-SIMP%C3%93SIO-INTERDESIGNERS)
 
-##  ̶̰̰ ̷ ̷̷̷ ̷̷̷̶̷̷̷ ̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷R̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰Ḛ̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷P̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰O̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰S̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰Ḭ̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷T̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰Ó̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰R̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰Ḭ̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷O̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰ ̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰Ḭ̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷N̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰T̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰Ḛ̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷R̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰D̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰Ḛ̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷S̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰Ḭ̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷G̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰N̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰Ḛ̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷R̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰S̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰ ̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰B̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰Ḛ̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷T̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰A̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̷̷̷̶̷̷̷̷̷̷̷̶̷̷̷̰
+## [ISBJ - INTERDESIGNERS SOCIAL BUSINESS JAM! 2017](https://github.com/InterDesigners/Interpedia/wiki/INTERDESIGNERS-SOCIAL-BUSINESS-JAM!)
+
+## [REPOSITÓRIO ISBJ! 2017](https://github.com/InterDesigners/Interpedia/wiki/Reposit%C3%B3rio-ISBJ!-2017)
