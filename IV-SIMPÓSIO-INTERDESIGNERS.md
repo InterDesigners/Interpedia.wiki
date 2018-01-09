@@ -1,7 +1,7 @@
 ![](https://scontent.fbau2-1.fna.fbcdn.net/v/t1.0-9/20882671_1622912441081901_4042312586046843014_n.jpg?oh=e70f71393b7b6a99b4ae01c9c0c37c18&oe=5A6131B0)
 ## ARQUIVOS ÚTEIS
 
-* [ANAIS DO IV SIMPÓSIO](https://www.yumpu.com/pt/document/view/59701582/iv-simposio-interdesigners) 
+* [ANAIS DO IV SIMPÓSIO](https://issuu.com/interdesignersbeta/docs/atas_inter) 
 * CERTIFICADOS
 * [FORMULÁRIO DE SUBMISSÃO](https://goo.gl/forms/fR4zB6CXgefJ7Fn73)
 * [INSCRIÇÃO GRATÚITA](https://goo.gl/forms/omEGq8Fegb0qZjdH3)
