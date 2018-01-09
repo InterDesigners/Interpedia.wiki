@@ -5,6 +5,8 @@ O jogo **Business To Business** que integra a programação do [INTERDESIGNERS B
 
 O ISBJ! 2017 é uma Rodada de Negócios Sociais, que  tem por objetivo a união entre a ONU, o mercado, universidade e comunidades, em busca de diretrizes de projeto em comum para o desenvolvimento social sustentável
 
+# [PROJETOS GERADOS](https://github.com/InterDesigners/Interpedia/wiki/Reposit%C3%B3rio-ISBJ!-2017)
+# [PARTICIPANTES](https://interdesignersbeta.wordpress.com/empresas-participantes/)
 # [PROGRAMAÇÃO](https://issuu.com/interdesignersbeta/docs/booklet_20interdesigners_20social_2)
 
 # COMO PARTICIPAR:
