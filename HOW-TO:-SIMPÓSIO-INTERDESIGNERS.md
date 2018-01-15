@@ -1,0 +1,26 @@
+# SIMPÓSIO INTERDESIGNERS
+Guia completo de como desenvolver um modelo de evento no formato simpósio interdesigners, com atualizações de bugs de execução.
+
+## SOBRE:
+o Simpósio Interdesigners é um evento que nasceu em 2014, com o R Misto na UNESP Bauru, como uma alternativa para disseminar a pesquisa acadêmica entre os alunos de graduação.
+
+## ESTRUTURA
+**Tempo Ideal:** 7 meses antes do evento
+
+**Quantidade de Pessoas**:  7
+
+Funções: **Comunicação, Design, Finanças, Gestão, Logística, Parceiros e Trabalhos.**
+
+**Comunicação:** A responsável pela comunicação deve Atrair participantes e convertê-los em inscrições, suportar o fechamento de parcerias (carta de apresentação e mídias para cotas) e auxiliar a gestão durante o evento e o pós evento.
+
+**Design:** Suporte fundamental da comunicação, responsável pelo desenvolvimento das mídias e produção das artes e materiais que serão utilizados no evento, bem como o desenvolvimento do site e a formatação do livro de atas do evento.
+
+**Finanças:** Responsável pela gestão de recursos e materiais para o desenvolvimento do simpósio. Trabalha junto com Parcerias através de metas de arrendamento, sustentabilidade do evento e estratégias para estrutura, KITs e coffee breaks.
+
+**Gestão:** Quem se responsabiliza por esse cargo é quem define, através de metodologias de grupo, a estratégia e conceito adotados para o evento, e garante o desenvolvimento do mesmo dentro das diretrizes e tempo pautados em gestão coletiva.
+
+**Logística:** Responsável pelas estratégias e estruturação do evento, como locais, datas, mobilidade, materiais necessários, e auxiliando o financeiro com projetos de economia criativa (empréstimos de materiais, troca de serviços)
+
+**Parceiros:** Responsável por analisar as necessidades do evento, de forma clínica, e fazer gestão de mídias e recursos sociais para a obtenção de incentivo financeiro e artigos para compor o evento, trabalhando com mensuráveis monetárias, e também parcerias institucionais, trabalhando com impacto e atração de conferencistas.
+
+**Trabalhos:** Quem fica em Trabalhos é responsável pela categorização de trabalhos, chamada de artigos, formação de banca, gestão do processo de avaliação, devolutivas de correções e organização, junto com logística, da apresentação dos mesmos durante o evento.
