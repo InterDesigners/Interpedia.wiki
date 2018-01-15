@@ -1,4 +1,4 @@
-# PASSO A PASSO:
+# X PASSOS:
 
 ## [HOW TO: SIMPÓSIO](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-SIMP%C3%93SIO-INTERDESIGNERS)
 ## [HOW TO: INTERDESIGNERS](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-INTERDESIGNERS)
