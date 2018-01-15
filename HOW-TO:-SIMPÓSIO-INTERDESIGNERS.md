@@ -27,7 +27,7 @@ Funções: **Comunicação, Design, Finanças, Gestão, Logística, Parceiros e 
 
 ## COMO FAZER:
 
-**PASSO I:** Forme o time que vai compor a organização. É importante que desenvolvam laços entre si, e partilhem do mesmo ideal de projeto. Pensem juntos na identidade do Simpósio, atrelada ao Interdesigners como um todo, a partir de seus objetivos próprios, respeitando a diretriz de ser um evento para a popularização da pesquisa científica na graduação. Também, desenvolva o projeto visual da conferência uma vez que a identidade esteja certa. 
+**PASSO I:** Forme o time que vai compor a organização. É importante que desenvolvam laços entre si, e partilhem do mesmo ideal de projeto. Pensem juntos na identidade do Simpósio, atrelada ao Interdesigners como um todo, a partir de seus objetivos próprios, respeitando a diretriz de ser um evento para a popularização da pesquisa científica na graduação. Também, desenvolva o projeto visual da conferência uma vez que a identidade esteja certa, e defina DATA - HORA - LOCAL - QUANTOS DIAS DE EVENTO.
 
 **Tempo:** 7 Meses Antes
  
@@ -35,18 +35,31 @@ Funções: **Comunicação, Design, Finanças, Gestão, Logística, Parceiros e 
 
 **Tempo:** 6 Meses Antes
 
-**PASSO III:**
+**PASSO III:** NO AR!O Evento Digital deve ser divulgado, de preferência, entre as 19:00 as 22:00, de quinta a sábado. Como é um evento acadêmico, estratégias para a eficiência na comunicação devem ser adotadas. Contate a Pós Graduação, peça a listagem de professores disponíveis para formar a banca, e faça uma pesquisa sobre sua titulação e área de atuação. **Note que Professores Doutores avaliam Professores Mestres (pós já concluída), que por sua vez avaliam Graduandos e Graduados.** Filtre por disponibilidade, tendo em vista que quanto mais pessoas estão associadas ao evento, maior o impacto dele, mas tenha certeza de que haverá ao menos um trabalho por professor convidado. 
+Acione professores e contatos de outras faculdades da cidade. Informe que haverá certificado com horas de atividade extra, de grande interesse dos alunos. Também, contate diretamente os professores do Departamento, pedindo que informem seus orientandos que submetam seus artigos para o Simpósio, e informando a data de abertura e encerramento da submissão de trabalhos. Pense, também, em redes para se conectar com faculdades de outras cidades. Seus professores são ótimas conexões para isso.
+
+**Tempo:** 5 Meses Antes
 
 **PASSO IV:**
 
+**Tempo:** 4 Meses Antes
+
 **PASSO V:**
+
+**Tempo:** 3 Meses Antes
 
 **PASSO VI:**
 
+**Tempo:** 2 Meses Antes
+
 **PASSO VII:**
+
+**Tempo:** 1 Mês Antes
 
 **PASSO VIII:**
 
 **PASSO IX:**
 
 **PASSO X:**
+
+**Tempo:** 1 Mês Depois
