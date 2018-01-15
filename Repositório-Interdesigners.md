@@ -7,13 +7,13 @@
 
 # PASSO A PASSO:
 
-## [HOW TO: INTERDESIGNERS](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-INTERDESIGNERS)
-## [HOW TO: SIMPÓSIO](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-SIMP%C3%93SIO-INTERDESIGNERS)
-## [HOW TO: SOCIAL BUSINESS JAM!](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-ISBJ!)
-## [HOW TO: ARCADE](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-ARCADE)
+### [HOW TO: INTERDESIGNERS](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-INTERDESIGNERS)
+### [HOW TO: SIMPÓSIO](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-SIMP%C3%93SIO-INTERDESIGNERS)
+### [HOW TO: SOCIAL BUSINESS JAM!](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-ISBJ!)
+### [HOW TO: ARCADE](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-ARCADE)
 
 # PROJETOS GERADOS:
 
-## #5 - IGUALDADE DE GÊNERO
-## #15 - VIDA SOBRE A TERRA
-## #17 - PARCERIA PELAS METAS
+### ODS #5 - [IGUALDADE DE GÊNERO ( CASE LIV + JORNAL JR)](https://github.com/InterDesigners/Interpedia/wiki/ODS-5:-IGUALDADE-DE-G%C3%8ANERO)
+### ODS #15 - [VIDA SOBRE A TERRA ( CASE WF + LÓTUS JR)]()
+### PDS #17 - [PARCERIAS PELAS METAS ( CASE AIESEC + SEBRAE BAURU + N OVO)]()
