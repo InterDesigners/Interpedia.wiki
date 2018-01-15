@@ -4,7 +4,7 @@
 
 ## [#PRESSPlay](https://github.com/InterDesigners/Interpedia/wiki/%23PressPlay)
 
-## - [HISTÓRIA](https://github.com/InterDesigners/Interpedia/wiki/A-HIST%C3%93RIA)
+## [HISTÓRIA](https://github.com/InterDesigners/Interpedia/wiki/A-HIST%C3%93RIA)
 
 ### - [PERSONAGENS](https://github.com/InterDesigners/Interpedia/wiki/PERSONAGENS)
 
