@@ -9,9 +9,9 @@ o Interdesigners Social Business JAM! (ISBJ) - é uma oficina de 3 dias, que nas
 
 **Quantidade de Pessoas**:  MIN 6
 
-Funções: **Oficineiro, Facilitador, Cliente, EJ e Encontrista**
-
 Materiais Necessários: Oficinas (Social Business Model Canvas, Desenvolvimento de Projetos, Design Thinking, Elevator Pitch e SDGs - Sustainable Development Goals), 1 Monitor, folhas e post its. +BÔNUS: Premiação para projeto vencedor.
+
+Funções: **Oficineiro, Facilitador, Cliente, EJ e Encontrista**
 
 **OFICINEIRO:** Responsável pelo desenvolvimento geral da oficina ISBJ! 2017, desde o pré evento até o pós evento. É o gestor que fará com que a operação seja bem executada, e facilitador principal. Deve possuir os conhecimentos básicos facilitados durante o JAM!
 
