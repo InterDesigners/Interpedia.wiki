@@ -1,6 +1,6 @@
 EMPRESA JUNIOR RESPONSÁVEL: **[LÓTUS JUNIOR](https://lotusjr.wixsite.com/lotusjunior)**
 
-CLIENTE: WF - WASTE FUEL
+CLIENTE: **WF - WASTE FUEL**
 
 BRIEFING DO ATENDIMENTO:
 
