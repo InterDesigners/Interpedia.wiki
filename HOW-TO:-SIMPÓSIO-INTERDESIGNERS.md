@@ -58,13 +58,23 @@ Pense, também, em redes para se conectar com faculdades de outras cidades. Seus
 
 **PASSO VIII:** CHEGOU A HORA! Preparados os cerimoniais de abertura/encerramento/atividades, chegue com ao menos 2:30 horas de antecedência junto com sua equipe. Monte a entrada e o credenciamento. Prepare a mesa para os convidados, com água, o microfone e os recursos solicitados pelos mesmos. Sempre, no início de uma atividade, convide as pessoas para participarem. As coisas deverão ocorrer normalmente, mas fique sempre atento junto a equipe, como apoios da atividade, sem chamar atenção para si, como bons anfitriões. Siga o cronograma, se antecipe para problemas e esteja sempre 30 minutos antes no local das atividades, para garantir o cumprimento de prazos e qualidade de entrega. Imprevistos ocorrerão, mas pense sempre em soluções, nunca em problemas.
 
-**PASSO IX:** 
+**PASSO IX:** APRESENTAÇÃO DE TRABALHOS - Esse evento durante a programação do Simpósio é o mais importante em termos de proposta. Você deverá organizar a sessão de apresentação de painéis. Elenque 3 professores para assistirem cada apresentação de painel, ainda tomando cuidado para não colocar o professor autor para assistir o próprio trabalho. Limite para que cada professor assista, ao máximo, 4 trabalhos. Ao assistirem as apresentações, os professores devem dar nota 0 - 10 em itens de pontuação da apresentação (Disponível no Drive), gerando assim um placar de notas entre os trabalhos. Você pode aproveitar essa oportunidade para premiar trabalhos, se for compatível com a estratégia do evento.
 
-**PASSO X:**
+**PASSO X:** CERTIFICADOS E LIVRO DE ATAS - Depois que o evento acontecer, você deve reunir os artigos submetidos para o simpósio, que foram aprovados, e editorá-los no livro de atas do ano. Os modelos prévios (2014-2017) estão disponíveis no site e devem permanecer assim, para que todos possam consultá-los (até durante o desenvolvimento do novo evento). Os modelos podem variar, então consulte as ideias já feitas para facilitar seu trabalho.
+Assim que pronto, peça ajuda à Profa Cassia ou ao Prof. Paschoarelli para gerar o Código ISBN do Livro de Atas, que é o código de registro dele para poder ser utilizado no Curriculum Lattes.
 
 **Tempo:** 1 Mês Depois
 
+#LINKS ÚTEIS
+
+INFORMAÇÕES FAAC
 http://www.bauru.unesp.br/#!/dsaa/central-de-informacoes
+
+ADMINISTRAÇÃO FAAC
 http://www.faac.unesp.br/#!/administracao/
+
+DTA - ANGÉLICA - RESERVA DE SALAS, AUDITÓRIOS E E GUILHERMÃO
 http://www.faac.unesp.br/#!/administracao/diretoria-tecnica-academica/
+
+STAEPE - MICROFONE, IMPRESSÃO DE PAINÉIS, PROJETORES, MATERIAIS DIVERSOS
 http://www.faac.unesp.br/#!/administracao/--secao-tecnica-de-apoio-ao-ensino-pesquisa-e-extensao/
