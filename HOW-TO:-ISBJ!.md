@@ -1,8 +1,8 @@
-# SIMPÓSIO INTERDESIGNERS
+# INTERDESIGNERS SOCIAL BUSINESS JAM! 
 Guia completo de como desenvolver um modelo de evento no formato Rodada de Negócios Sociais, com atualizações de bugs de execução.
 
 ## SOBRE:
-o Interdesigners Social Business JAM! (ISBJ! 2017) - é um evento que nasceu em 2014, com o R Misto na UNESP Bauru, como uma alternativa para disseminar o desenvolvimento social sustentável entre empresários e alunos de graduação.
+o Interdesigners Social Business JAM! (ISBJ) - é uma oficina de 3 dias, que nasceu em 2017 como uma proposta B2B para o Setor 2,5 no Interdesigners. Assim, o ISBJ se posiciona como uma alternativa para disseminar o desenvolvimento social sustentável entre empresários e alunos de graduação.
 
 ## ESTRUTURA
 **Tempo Ideal:** 4 meses antes do evento
