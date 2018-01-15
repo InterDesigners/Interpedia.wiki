@@ -1,6 +1,6 @@
 # PASSO A PASSO:
 
-## Simpósio
+## [HOW TO: SIMPÓSIO](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-SIMP%C3%93SIO-INTERDESIGNERS)
 ## Interdesigners
 ## JAM!
 ## MODELO DE NEGÓCIOS SOCIAIS
