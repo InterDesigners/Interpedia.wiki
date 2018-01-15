@@ -48,16 +48,21 @@ Funções: **Oficineiro, Facilitador, Cliente, EJ e Encontrista**
 # LINKS ÚTEIS
 
 DESIGN THINKING
+
 http://www.sebrae.com.br/sites/PortalSebrae/artigos/entenda-o-design-thinking,369d9cb730905410VgnVCM1000003b74010aRCRD
 
 ECHOS SOCIAL BUSINESS CANVAS
+
 https://escoladesignthinking.echos.cc/blog/2016/10/toolkit-de-inovacao-social-atualizado-aprenda-como-impactar-positivamente-a-sociedade/
 
 GOLDEN CIRCLE
+
 https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action?language=pt-br
 
 PROGRAMAÇÃO 2017
+
 https://issuu.com/interdesignersbeta/docs/booklet_20interdesigners_20social_2
 
 SDGS (ONU)
+
 https://nacoesunidas.org/pos2015/agenda2030/
