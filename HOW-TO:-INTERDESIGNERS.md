@@ -58,19 +58,19 @@ DICA: Não coloque muitas coisas na programação, e nada pela manhã. Você que
 
 **Tempo:** 3 Meses Antes
 
-**PASSO VI:** INSCRIÇÕES: Durante a chamada dos editais, abra as inscrições com um lote promocional que faça impacto nas mídias, com promoções e compartilhamento. Ao fim desse lote promocional, é a hora de divulgar as atrações. Libere a programação do evento, os convidados, as oficinas e editais selecionados para o evento. Utilize isso de material para engajamento nas mídias sociais e termômetros para o evento. Estipule o valor dos lotes e número de inscrições a partir da estratégia do Interdesigners.
+**PASSO VI:** IMPACTOS: Durante a chamada dos editais, abra as inscrições com um lote promocional que faça impacto nas mídias, com promoções e compartilhamento. Ao fim desse lote promocional, é a hora de divulgar as atrações. Libere a programação do evento, os convidados, as oficinas e editais selecionados para o evento. Utilize isso de material para engajamento nas mídias sociais e termômetros para o evento. 
 
 **Tempo:** 2 Meses Antes
 
-**PASSO VII:** INSCRIÇÕES  Nessa fase, você deve apresentar a programação do evento (quando e onde serão as apresentações de trabalho, palestra de abertura e encerramento e algo mais que deseja inserir para compor o programa). Anuncie os coffee breaks para participantes, vale a pena! E prepare os planos B em casos de imprevistos durante o evento. Contate seus fornecedores essenciais, como materiais gráficos (crachás e banners), o STAEPE para microfone/projetor/cavaletes para painéis (certifique-se da conservação cavaletes), Coffee Break, e remarketing para os Alunos (esse último deve ser constante desde o PASSO I).
+**PASSO VII:** INSCRIÇÕES - Estipule o valor dos lotes e número de inscrições a partir da estratégia do Interdesigners. Quantos encontristas você espera nas previsões realista, pessimista e otimista. Venda as inscrições sabendo que farão uma curva em U, onde cada extremo é respectivamente o início das vendas com os lotes promocionais, e o fim das vendas na abertura do evento. O trabalho é bolar estratégias para que a distância das extremidades superiores até a parte de baixo do U não seja uma vala grande. Venda pacotes com o KIT encontrista, elaborado em conjunto com o financeiro, comunicação e logística. Se desenvolveu peças de comunicação adicionais, como no caso do Interdesigners Beta que produziu 4 Jogos Virtuais, essa é a hora de utilizá-las.
 
 **Tempo:** 1-2 Meses Antes
 
 **PASSO VIII:** CHEGOU A HORA! Preparados os cerimoniais de abertura/encerramento/atividades, chegue com ao menos 2:30 horas de antecedência junto com sua equipe. Monte a entrada e o credenciamento. Prepare a mesa para os convidados, com água, o microfone e os recursos solicitados pelos mesmos. Prepare as salas para as oficinas, com os materiais necessários para cada uma, que devem estar separados na sala da COIDe. Sempre, no início de uma atividade, convide as pessoas para participarem. As coisas deverão ocorrer normalmente, mas fique sempre atento junto a equipe, como apoios da atividade, sem chamar atenção para si, como bons anfitriões. Siga o cronograma, se antecipe para problemas e esteja sempre 30 minutos antes no local das atividades, para garantir o cumprimento de prazos e qualidade de entrega. Imprevistos ocorrerão, mas pense sempre em soluções, nunca em problemas.
 
-**PASSO IX:** SALA DA COIDE - A central de operações da COIDe deve conter os materiais das oficinas separados, a programação passível de alterações, e central de informações. Por experiência,
+**PASSO IX:** SALA DA COIDE - A central de operações da COIDe deve conter os materiais das oficinas separados, a programação passível de alterações, e central de informações. Por experiência,é interessante transformar esse QG em um espaço de convivência, com atividades e os bazares junto.
 
-**PASSO X:** ENCERRAMENTO E PIPELINE - Depois que o evento acontecer, você deve reunir 
+**PASSO X:** ENCERRAMENTO E PIPELINE - Depois que o evento acontecer, você deve reunir as informações geradas, como trabalhos, fotos e ações de parceiros para dar um feedback aos Stakeholders, bem como gerar certificados de participação para os Encontristas, Monitores, Registros, Oficineiros e demais participantes.
 
 **Tempo:** 1 Mês Depois
 
