@@ -12,6 +12,8 @@ o Interdesigner, Encontro de Design que acontece em Bauru, é um evento que nasc
 Funções Administrativas: **Comunicação, Design, Finanças, Gameficação, Gestão, Integração, Logística, Parceiros e Trabalhos.**
 Funções Executivas: **Apoio, Monitores e Registros.**
 
+**Apoio:** Função que auxilia a logística e a integração a desenvolver e executar questões de seu trabalho ao longo do evento.
+
 **Comunicação:** A responsável pela comunicação deve Atrair participantes e convertê-los em inscrições, suportar o fechamento de parcerias (carta de apresentação e mídias para cotas) e auxiliar a gestão durante o evento e o pós evento.
 
 **Design:** Suporte fundamental da comunicação, responsável pelo desenvolvimento das mídias e produção das artes e materiais que serão utilizados no evento, bem como o desenvolvimento do site e a formatação do livro de atas do evento.
@@ -26,7 +28,11 @@ Funções Executivas: **Apoio, Monitores e Registros.**
 
 **Logística:** Responsável pelas estratégias e estruturação do evento, como locais, datas, mobilidade, materiais necessários, e auxiliando o financeiro com projetos de economia criativa (empréstimos de materiais, troca de serviços)
 
+**Monitores:** Responsáveis pelo contato direto com os Encontristas, são guardiões das oficinas, palestras e eventos como suporte de sala, infraestrutura e demais ocorrências.
+
 **Parceiros:** Responsável por analisar as necessidades do evento, de forma clínica, e fazer gestão de mídias e recursos sociais para a obtenção de incentivo financeiro e artigos para compor o evento, trabalhando com mensuráveis monetárias, e também parcerias institucionais, trabalhando com impacto e atração de conferencistas.
+
+**Registros:** Enquanto as atividades acontecem, os Registros são responsáveis por capturarem todos os momentos do evento, fazendo cobertura para os encontristas, bem como para os parceiros que disponibilizaram materiais no evento.
 
 **Trabalhos:** Quem fica em Trabalhos é responsável pela categorização de trabalhos, chamada de artigos, formação de banca, gestão do processo de avaliação, devolutivas de correções e organização, junto com logística, da apresentação dos mesmos durante o evento.
 
