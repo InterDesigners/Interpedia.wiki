@@ -4,7 +4,7 @@
 
 ## [#PRESSPlay](https://github.com/InterDesigners/Interpedia/wiki/%23PressPlay)
 
-### - [HISTÓRIA](https://github.com/InterDesigners/Interpedia/wiki/A-HIST%C3%93RIA)
+## - [HISTÓRIA](https://github.com/InterDesigners/Interpedia/wiki/A-HIST%C3%93RIA)
 
 ### - [PERSONAGENS](https://github.com/InterDesigners/Interpedia/wiki/PERSONAGENS)
 
@@ -16,4 +16,4 @@
 
 ## [ISBJ - INTERDESIGNERS SOCIAL BUSINESS JAM! 2017](https://github.com/InterDesigners/Interpedia/wiki/INTERDESIGNERS-SOCIAL-BUSINESS-JAM!)
 
-### - [REPOSITÓRIO ISBJ! 2017](https://github.com/InterDesigners/Interpedia/wiki/Reposit%C3%B3rio-ISBJ!-2017)
+## [REPOSITÓRIO INTERDESIGNERS](https://github.com/InterDesigners/Interpedia/wiki/Reposit%C3%B3rio-Interdesigners)
