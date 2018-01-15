@@ -27,7 +27,7 @@ Funções: **Comunicação, Design, Finanças, Gestão, Logística, Parceiros e 
 
 ## COMO FAZER:
 
-**PASSO I:** Forme o time que vai compor a organização. É importante que desenvolvam laços entre si, e partilhem do mesmo ideal de projeto. Pensem juntos na identidade do Simpósio, atrelada ao Interdesigners como um todo, a partir de seus objetivos próprios, respeitando a diretriz de ser um evento para a popularização da pesquisa científica na graduação. Também, desenvolva o projeto visual da conferência uma vez que a identidade esteja certa, e defina DATA - HORA - LOCAL - QUANTOS DIAS DE EVENTO, informando o orientador, o chefe de departamento e a Prefeitura do Câmpus sobre as datas e espaços utilizados. Recomendamos a SALA 1 ou o Anfiteatro das 70s. Defina também datas para abertura e encerramento para a submissão dos trabalhos, data de divulgação dos resultados dos trabalhos (correções) e a data de envio final (trabalho corrigido com formatação em layout para o livro de atas + painel de exposição).
+**PASSO I:** Forme o time que vai compor a organização. É importante que desenvolvam laços entre si, e partilhem do mesmo ideal de projeto. Pensem juntos na identidade do Simpósio, atrelada ao Interdesigners como um todo, a partir de seus objetivos próprios, respeitando a diretriz de ser um evento para a popularização da pesquisa científica na graduação. Também, desenvolva o projeto visual da conferência uma vez que a identidade esteja certa, e defina DATA - HORA - LOCAL - QUANTOS DIAS DE EVENTO, informando o orientador, o chefe de departamento e a Prefeitura do Câmpus (CHECAR LINKS ANEXOS) sobre as datas e espaços utilizados. Recomendamos a SALA 1 ou o Anfiteatro das 70s. Defina também datas para abertura e encerramento para a submissão dos trabalhos, data de divulgação dos resultados dos trabalhos (correções) e a data de envio final (trabalho corrigido com formatação em layout para o livro de atas + painel de exposição).
 
 **Tempo:** 7 Meses Antes
  
@@ -48,18 +48,23 @@ Pense, também, em redes para se conectar com faculdades de outras cidades. Seus
 
 **Tempo:** 3 Meses Antes
 
-**PASSO VI:** Assim que tiver todas as fichas reunidas, devolva com os resultados para quem enviou os trabalhos (email disponível no formulário de submissão de trabalhos). Peça para que reenviem com as correções feitas. Para a Apresentação, temos os painéis (formato deve se encontrar disponível junto ao layout de formatação no site. Já existe modelo no drive.), porém você pode decidir se fará sessões de apresentação oral (20 minutos/slideshow), reunidas por temáticas, ou até mesmo apresentação online (vídeo de apresentação gravado e exibido em sala, com ou sem conferência para bate papo)..
+**PASSO VI:** Assim que tiver todas as fichas reunidas, devolva com os resultados para quem enviou os trabalhos (email disponível no formulário de submissão de trabalhos). Peça para que reenviem com as correções feitas. Para a Apresentação, temos os painéis (formato deve se encontrar disponível junto ao layout de formatação no site. Já existe modelo no drive.), porém você pode decidir se fará sessões de apresentação oral (20 minutos/slideshow), reunidas por temáticas, ou até mesmo apresentação online (vídeo de apresentação gravado e exibido em sala, com ou sem conferência para bate papo).
 
 **Tempo:** 2 Meses Antes
 
-**PASSO VII:**
+**PASSO VII:** Nessa fase, você deve apresentar a programação do evento (quando e onde serão as apresentações de trabalho, palestra de abertura e encerramento e algo mais que deseja inserir para compor o programa). Anuncie os coffee breaks para participantes, vale a pena! E prepare os planos B em casos de imprevistos durante o evento. Contate seus fornecedores essenciais, como materiais gráficos (crachás e banners), o STAEPE para microfone/projetor/cavaletes para painéis (certifique-se da conservação cavaletes), Coffee Break, e remarketing para os Alunos (esse último deve ser constante desde o PASSO I).
 
 **Tempo:** 1 Mês Antes
 
-**PASSO VIII:**
+**PASSO VIII:** CHEGOU A HORA! Preparados os cerimoniais de abertura/encerramento/atividades, chegue com ao menos 2:30 horas de antecedência junto com sua equipe. Monte a entrada e o credenciamento. Prepare a mesa para os convidados, com água, o microfone e os recursos solicitados pelos mesmos. Sempre, no início de uma atividade, convide as pessoas para participarem. As coisas deverão ocorrer normalmente, mas fique sempre atento junto a equipe, como apoios da atividade, sem chamar atenção para si, como bons anfitriões. Siga o cronograma, se antecipe para problemas e esteja sempre 30 minutos antes no local das atividades, para garantir o cumprimento de prazos e qualidade de entrega. Imprevistos ocorrerão, mas pense sempre em soluções, nunca em problemas.
 
-**PASSO IX:**
+**PASSO IX:** 
 
 **PASSO X:**
 
 **Tempo:** 1 Mês Depois
+
+http://www.bauru.unesp.br/#!/dsaa/central-de-informacoes
+http://www.faac.unesp.br/#!/administracao/
+http://www.faac.unesp.br/#!/administracao/diretoria-tecnica-academica/
+http://www.faac.unesp.br/#!/administracao/--secao-tecnica-de-apoio-ao-ensino-pesquisa-e-extensao/
