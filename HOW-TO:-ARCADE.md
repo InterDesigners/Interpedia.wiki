@@ -2,7 +2,7 @@
 Guia completo de como desenvolver um modelo de ARCADE topo de mesa com vários jogos e botões/joystick vintage.
 
 ## SOBRE:
-O projeto fez parte de uma campanha de desenvolvimento de produto partindo arrecadação tipo Crowdfunding de BetaCoins, moeda oficial do Interdesigners- [VER MANUAL DO JOGO](https://github.com/InterDesigners/Interpedia/wiki/MANUAL-DO-JOGO) 
+O projeto fez parte de uma campanha de desenvolvimento de produto partindo arrecadação tipo Crowdfunding de BetaCoins, moeda oficial do Interdesigners [+ VER MANUAL DO JOGO](https://github.com/InterDesigners/Interpedia/wiki/MANUAL-DO-JOGO) 
 
 ![](https://static.wixstatic.com/media/9d6116_cb7c12c46d50490cbeeb78ca44908804~mv2_d_5184_3456_s_4_2.jpg/v1/fill/w_749,h_499,al_c,q_90,usm_0.66_1.00_0.01/9d6116_cb7c12c46d50490cbeeb78ca44908804~mv2_d_5184_3456_s_4_2.webp)
 
@@ -31,4 +31,22 @@ Materiais Necessários:
 
 1 Raspberry Pi 3 model B com fonte 5V (celular).
 
+## COMO MONTAR:
 
+PROJETO PARA ARMÁRIO MDF - CNC - [CLIQUE PARA VISUALIZAR](https://drive.google.com/open?id=0B59_GLcjRh0YWWdqVmxSbDFtX1k)
+
+MAPA DE INSTALAÇÃO DOS BOTÕES - [CLIQUE PARA VISUALIZAR](https://drive.google.com/open?id=0B59_GLcjRh0YNlNFSmxaNUhIMlk)
+
+COMO FAZER A INSTALAÇÃO DOS BOTÕES - [CLIQUE PARA VISUALIZAR](https://www.youtube.com/watch?v=XMkJwutH8xA)
+
+COMO PROGRAMAR O RASPBERRY - [CLIQUE PARA VISUALIZAR](http://oldplayers.com.br/wp/arcades/usando-raspberry-pi-3-model-b-para-montar-um-arcade/)
+
+PARAFUSE AS CHAPAS DEPOIS DE RECORTADAS DE ACORDO COM O PROJETO
+
+ADESIVE SE FOR O CASO
+
+POSICIONE O MONITOR E OS BOTÕES
+
+FAÇA A INSTALAÇÃO ELÉTRICA 
+
+DÊ O ACABAMENTO DE PREFERÊNCIA.
