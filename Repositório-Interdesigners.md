@@ -3,7 +3,7 @@
 ## [HOW TO: INTERDESIGNERS](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-INTERDESIGNERS)
 ## [HOW TO: SIMPÓSIO](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-SIMP%C3%93SIO-INTERDESIGNERS)
 ## [HOW TO: SOCIAL BUSINESS JAM!](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-ISBJ!)
-## ARCADE
+## [HOW TO: ARCADE](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-ARCADE)
 
 # PROJETOS GERADOS:
 
