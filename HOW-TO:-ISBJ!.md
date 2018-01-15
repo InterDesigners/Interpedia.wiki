@@ -2,7 +2,7 @@
 Guia completo de como desenvolver um modelo de evento no formato Rodada de Negócios Sociais, com atualizações de bugs de execução.
 
 ## SOBRE:
-o Interdesigners Social Business JAM! (ISBJ) - é uma oficina de 3 dias, que nasceu em 2017 como uma proposta B2B para o Setor 2,5 no Interdesigners. Assim, o ISBJ se posiciona como uma alternativa para disseminar o desenvolvimento social sustentável entre empresários e alunos de graduação.
+o Interdesigners Social Business JAM! (ISBJ) - é uma oficina de 3 dias, que nasceu em 2017 como uma proposta B2B para o Setor 2,5 no Interdesigners. Assim, o ISBJ se posiciona como uma alternativa para disseminar o desenvolvimento social sustentável entre empresários e alunos de graduação. - [VER PÁGINA DO ISBJ! 2017](https://github.com/InterDesigners/Interpedia/wiki/INTERDESIGNERS-SOCIAL-BUSINESS-JAM!) 
 
 ## ESTRUTURA
 **Tempo Ideal:** 4 meses antes do evento
@@ -29,24 +29,35 @@ Funções: **Oficineiro, Facilitador, Cliente, EJ e Encontrista**
 
 **Tempo:** 3-4 Meses Antes
  
-**PASSO II:** CAPTAÇÃO - Inicie a captação de empresas que se tornarão clientes no JAM!, para mensurar e qualificar posteriormente a demanda de Empresas Juniores componentes. Foque em Empresas Individuais e MEs para o Desenvolvimento Sustentável, bem como a Indústria para focar na sua versão 4.0. Faça telefonemas, vá pessoalmente e apresente um PITCH do que é o evento, ganhando através da geração de soluções para a empresa com 100% de subsídio pelo evento.
+**PASSO II:** CAPTAÇÃO - Inicie a captação de empresas que se tornarão clientes no JAM!, para mensurar e qualificar posteriormente a demanda de Empresas Juniores componentes. Foque em Empresas Individuais e MEs para o Desenvolvimento SuPASSO II:** CAPTAÇÃO - Inicie a captação de empresas que se tornarão clientes no JAM!, para mensurar e qualificar posstentável, bem como a Indústria para focar na sua versão 4.0. Faça telefonemas, vá pessoalmente e apresente um PITCH do que é o evento, ganhando através da geração de soluções para a empresa com 100% de subsídio pelo evento.
 
-**PASSO III:** 
+**PASSO III:** ATENDIMENTO - Hora da captação de Empresas Juniores para participarem do evento para atenderem as empresas, agrupados a partir de atividade fim da EJ. Também faça telefonemas, vá pessoalmente e apresente um PITCH do que é o evento, de maneira bem simples, ganhando através da geração de projetos e conversão de clientes.
 
-**PASSO IV:** 
+**PASSO IV:** Monte o cronograma do evento a partir de 4 etapas: 
 
-**PASSO V:** 
+**PASSO V:** Discussões e Palestras para gerar embasamento comum entre os jogadores e Rodada de Negócios: Atendimento e COFFEE BREAK Gratuito para Empresas, realizado pelas EJs, com base em atividades em comum, para diagnóstico de problemas e bate papo para apontamento de diretrizes de trabalho.
 
-**PASSO VI:** 
+**PASSO VI:** CAPACITAÇÕES (OFICINAS) de Design Thinking, Elevator Pitch, Golden Circle e SDGs - Sustainable Development Goals (VER LINKS DE RODAPÉ)
 
-**PASSO VII:** 
+**PASSO VII:** Formação de Grupo de Trabalho, Inserção da Demanda Social baseada na SDG escolhida (ONU) e Sessão de Desenvolvimento dos Projetos através de Social Business Model Canvas e Desenvolvimento de Projetos.
 
-**PASSO VIII:** 
+**PASSO VIII:** Apresentação dos trabalhos para Banca e Premiação a partir de Mensuráveis.
 
-**PASSO IX:** 
-
-**PASSO X:** 
-
-**Tempo:** 1 Mês Depois
+**PASSO IX:** Relatório, passo a passo e abertura da inovação gerada.
 
 # LINKS ÚTEIS
+
+DESIGN THINKING
+http://www.sebrae.com.br/sites/PortalSebrae/artigos/entenda-o-design-thinking,369d9cb730905410VgnVCM1000003b74010aRCRD
+
+ECHOS SOCIAL BUSINESS CANVAS
+https://escoladesignthinking.echos.cc/blog/2016/10/toolkit-de-inovacao-social-atualizado-aprenda-como-impactar-positivamente-a-sociedade/
+
+GOLDEN CIRCLE
+https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action?language=pt-br
+
+PROGRAMAÇÃO 2017
+https://issuu.com/interdesignersbeta/docs/booklet_20interdesigners_20social_2
+
+SDGS (ONU)
+https://nacoesunidas.org/pos2015/agenda2030/
