@@ -50,3 +50,6 @@ POSICIONE O MONITOR E OS BOTÕES
 FAÇA A INSTALAÇÃO ELÉTRICA 
 
 DÊ O ACABAMENTO DE PREFERÊNCIA.
+
+
+![](https://static.wixstatic.com/media/9d6116_bbad8efb271547df99b30653ebeb72ac~mv2_d_4769_3179_s_4_2.jpg/v1/fill/w_749,h_499,al_c,q_90,usm_0.66_1.00_0.01/9d6116_bbad8efb271547df99b30653ebeb72ac~mv2_d_4769_3179_s_4_2.webp)
