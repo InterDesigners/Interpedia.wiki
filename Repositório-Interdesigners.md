@@ -3,6 +3,7 @@
 ## [HOW TO: SIMPÓSIO](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-SIMP%C3%93SIO-INTERDESIGNERS)
 ## [HOW TO: INTERDESIGNERS](https://github.com/InterDesigners/Interpedia/wiki/HOW-TO:-INTERDESIGNERS)
 ## JAM!
+## ARCADE
 ## MODELO DE NEGÓCIOS SOCIAIS
 
 # PROJETOS GERADOS:
