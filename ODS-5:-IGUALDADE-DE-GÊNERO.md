@@ -2,8 +2,8 @@
 
 ### CLIENTE: **[LIV SEMIJÓIAS](https://www.livsemijoias.com/)**
 
-### BRIEFING DO ATENDIMENTO: Impulsionar a venda de semijóias finas no mercado
-Digital e em Bauru.
+### BRIEFING DO ATENDIMENTO: 
+Impulsionar a venda de semijóias finas no mercado Digital e em Bauru.
 
 ### PROJETO GERADO:
 
